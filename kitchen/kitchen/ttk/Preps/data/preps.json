@@ -139,13 +139,12 @@
     "en": "BALSAMIC MAYO SAUCE",
     "vi": "SỐT BALSAMIC MAYO"
   },
-  "key": "Количество",
+  "key": "Майонез",
   "enabled": true,
   "ingredients": [
-    { "№": 1, "Продукт": "Количество", "Ingredient": "Amount", "Ingredient_vi": "Số lượng", "Шт/гр": "1100" },
-    { "№": 2, "Продукт": "Майонез", "Ingredient": "Mayonnaise", "Ingredient_vi": "Sốt mayonnaise", "Шт/гр": "800" },
-    { "№": 3, "Продукт": "Крем бальзамик", "Ingredient": "Balsamic cream", "Ingredient_vi": "Kem balsamic", "Шт/гр": "150" },
-    { "№": 4, "Продукт": "Вода", "Ingredient": "Water", "Ingredient_vi": "Nước", "Шт/гр": "150" }
+    { "№": 1, "Продукт": "Майонез", "Ingredient": "Mayonnaise", "Ingredient_vi": "Sốt mayonnaise", "Шт/гр": "800" },
+    { "№": 2, "Продукт": "Крем бальзамик", "Ingredient": "Balsamic cream", "Ingredient_vi": "Kem balsamic", "Шт/гр": "150" },
+    { "№": 3, "Продукт": "Вода", "Ingredient": "Water", "Ingredient_vi": "Nước", "Шт/гр": "150" }
   ],
   "process": {
     "ru": "Смешать все в миске венчиком до однородного состояния.",
