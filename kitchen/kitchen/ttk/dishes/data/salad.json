@@ -185,7 +185,78 @@
       "ru": "1. Пожарить креветки на растительном масле с солью, перцем и чесночным маслом.\n2. В миске нарвать салатный лист на некрупные куски, добавить рукколу (без веток), добавить соус и перемешать рукой в перчатке либо ложкой, чтобы соус покрыл всю поверхность салата.\n3. Выложить салатный лист на тарелку, положить нарезанный манго, выложить креветки, посыпать тыквенными семечками.",
       "en": "1. Fry the prawns in vegetable oil with salt, black pepper and garlic oil.\n2. Tear the lettuce into medium pieces in a bowl, add the rocket (stems removed), add the sauce and mix by hand with a glove or with a spoon so the sauce coats the whole salad.\n3. Place the dressed lettuce on the plate, add the cut mango, place the prawns on top, and sprinkle with pumpkin seeds.",
       "vi": "1. Áp chảo tôm với dầu thực vật, muối, tiêu đen và dầu tỏi.\n2. Trong tô, xé xà lách thành miếng vừa, thêm rau rocket (đã bỏ cành), cho sốt vào và trộn bằng tay có đeo găng hoặc bằng thìa để sốt phủ đều toàn bộ salad.\n3. Xếp xà lách ra đĩa, cho xoài đã cắt, xếp tôm lên trên và rắc hạt bí."
-    }
+    },
+    "photo": "photos/prawn salad mango.jpg"
+  },
+  {
+    "name": {
+      "ru": "Салат с креветками (руккола)",
+      "en": "Prawn Salad (rocket)",
+      "vi": "Salad tôm (rocket)"
+    },
+    "enabled": false,
+    "ingredients": [
+      {
+        "ru": "ПФ Руккола",
+        "en": "Rocket salad",
+        "vi": "Rau rocket (sơ chế)",
+        "amount": "35"
+      },
+      {
+        "ru": "Креветки",
+        "en": "Shrimps",
+        "vi": "Tôm",
+        "amount": "80"
+      },
+      {
+        "ru": "Помидоры Черри темные",
+        "en": "Dark Cherry",
+        "vi": "Cà chua bi đen",
+        "amount": "50"
+      },
+      {
+        "ru": "Сыр Пармезан",
+        "en": "Parmesan cheese",
+        "vi": "Phô mai Parmesan",
+        "amount": "15"
+      },
+      {
+        "ru": "Соус бальзамик",
+        "en": "Balsamic sauce",
+        "vi": "Sốt balsamic",
+        "amount": "5"
+      },
+      {
+        "ru": "ПФ Соус винегрет",
+        "en": "Vinaigrette sauce",
+        "vi": "Sốt vinaigrette (sơ chế)",
+        "amount": "10"
+      },
+      {
+        "ru": "Соль",
+        "en": "Salt",
+        "vi": "Muối",
+        "amount": "1"
+      },
+      {
+        "ru": "Масло растительное",
+        "en": "Oil",
+        "vi": "Dầu thực vật",
+        "amount": "10"
+      },
+      {
+        "ru": "ПФ Чесночное масло",
+        "en": "Garlic oil",
+        "vi": "Dầu tỏi (sơ chế)",
+        "amount": "5"
+      }
+    ],
+    "process": {
+      "ru": "Выложить объемно на тарелку рукколу, нарезать черри, выложить поверх рукколы. Полить соусом винегрет. Креветки обжарить с солью и чесночным маслом. Выложить на салат. Полить соус бальзамик. Посыпать сыром пармезан.",
+      "en": "Put the arugula on a plate, cut the cherry tomatoes, put it on top of the arugula. Pour the vinaigrette sauce. Fry the shrimps with salt and garlic oil. Put it on the salad. Pour the balsamic sauce. Sprinkle with Parmesan cheese.",
+      "vi": "Xếp rau rocket vào đĩa, cắt cà chua bi và đặt lên trên. Rưới sốt vinaigrette. Áp chảo tôm với muối và dầu tỏi. Đặt tôm lên salad, rưới sốt balsamic và rắc phô mai Parmesan."
+    },
+    "photo": "photos/prawn salad.png"
   },
   {
     "name": {
@@ -467,6 +538,7 @@
       "ru": "1. Смешать в миске оливковое масло и песто.\n2. Салатный лист нарвать на некрупные куски, добавить рукколу (без веток). Смешать в миске с соусом рукой в перчатке либо ложкой, чтобы соус покрыл всю поверхность салата, выложить на тарелку.\n3. Оливки и томаты нарезать напополам наискосок, выложить на салатный лист.\n4. Посыпать тыквенными семечками.",
       "en": "1. Mix the olive oil and pesto in a bowl.\n2. Tear the lettuce into medium pieces, add the rocket (stems removed). Mix in the bowl with the sauce by hand with a glove or with a spoon so the sauce coats the whole salad, then place on the plate.\n3. Cut the olives and tomatoes in half on the diagonal and place them on the lettuce.\n4. Sprinkle with pumpkin seeds.",
       "vi": "1. Trộn dầu ô liu và sốt pesto trong tô.\n2. Xé xà lách thành miếng vừa, thêm rau rocket (đã bỏ cành). Trộn trong tô với sốt bằng tay có đeo găng hoặc bằng thìa để sốt phủ đều toàn bộ salad, rồi xếp ra đĩa.\n3. Cắt oliu và cà chua bi làm đôi theo đường chéo, xếp lên xà lách.\n4. Rắc hạt bí."
-    }
+    },
+    "photo": "photos/green salad.jpg"
   }
 ]

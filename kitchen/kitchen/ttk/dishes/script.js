@@ -15,11 +15,11 @@ function goBack() {
 
 // ==== Пути к JSON-файлам ====
 const dataFiles = {
-  breakfast: 'data/breakfast.json?v=20261110-1',
-  soup: 'data/soup.json?v=20261110-1',
-  salad: 'data/salad.json?v=20261110-1',
-  main: 'data/main.json?v=20261110-1',
-  sandwich: 'data/sandwich.json?v=20261110-1'
+  breakfast: 'data/breakfast.json?v=20261110-2',
+  soup: 'data/soup.json?v=20261110-2',
+  salad: 'data/salad.json?v=20261110-2',
+  main: 'data/main.json?v=20261110-2',
+  sandwich: 'data/sandwich.json?v=20261110-2'
 };
 
 // ==== Модалка для фото ====
