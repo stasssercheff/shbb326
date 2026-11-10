@@ -135,6 +135,26 @@
     },
     {
   "name": {
+    "ru": "СОУС БАЛЬЗАМИК МАЙО",
+    "en": "BALSAMIC MAYO SAUCE",
+    "vi": "SỐT BALSAMIC MAYO"
+  },
+  "key": "Количество",
+  "enabled": true,
+  "ingredients": [
+    { "№": 1, "Продукт": "Количество", "Ingredient": "Amount", "Ingredient_vi": "Số lượng", "Шт/гр": "1100" },
+    { "№": 2, "Продукт": "Майонез", "Ingredient": "Mayonnaise", "Ingredient_vi": "Sốt mayonnaise", "Шт/гр": "800" },
+    { "№": 3, "Продукт": "Крем бальзамик", "Ingredient": "Balsamic cream", "Ingredient_vi": "Kem balsamic", "Шт/гр": "150" },
+    { "№": 4, "Продукт": "Вода", "Ingredient": "Water", "Ingredient_vi": "Nước", "Шт/гр": "150" }
+  ],
+  "process": {
+    "ru": "Смешать все в миске венчиком до однородного состояния.",
+    "en": "Mix everything in a bowl with a whisk until smooth and uniform.",
+    "vi": "Trộn tất cả trong tô bằng phới đến khi hỗn hợp đồng nhất."
+  }
+    },
+    {
+  "name": {
     "ru": "РИЕТ ИЗ ФОРЕЛИ",
     "en": "TROUT RIETT",
     "vi": "PA TÊ CÁ HỒI VÂN"

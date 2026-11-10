@@ -6,14 +6,54 @@
       "vi": "Salad gan ấm"
     },
     "ingredients": [
-      { "ru": "ПФ Печень", "en": "Liver", "vi": "Gan (sơ chế)", "amount": "120" },
-      { "ru": "ПФ Клубника", "en": "Strawberry", "vi": "Dâu tây (sơ chế)", "amount": "35" },
-      { "ru": "ПФ Салат микс", "en": "Mixed salad", "vi": "Salad trộn (sơ chế)", "amount": "70" },
-      { "ru": "ПФ руккола", "en": "Rocket salad", "vi": "Rau rocket (sơ chế)", "amount": "10" },
-      { "ru": "ПФ Сегменты апельсина", "en": "Orange segments", "vi": "Cam tách múi (sơ chế)", "amount": "50" },
-      { "ru": "ПФ цитрусовый соус", "en": "Citrus sauce", "vi": "Sốt cam chanh (sơ chế)", "amount": "15" },
-      { "ru": "Соус бальзамик", "en": "Balsamic sauce", "vi": "Sốt balsamic", "amount": "15" },
-      { "ru": "Соль", "en": "Salt", "vi": "Muối", "amount": "2" }
+      {
+        "ru": "ПФ Печень",
+        "en": "Liver",
+        "vi": "Gan (sơ chế)",
+        "amount": "120"
+      },
+      {
+        "ru": "ПФ Клубника",
+        "en": "Strawberry",
+        "vi": "Dâu tây (sơ chế)",
+        "amount": "35"
+      },
+      {
+        "ru": "ПФ Салат микс",
+        "en": "Mixed salad",
+        "vi": "Salad trộn (sơ chế)",
+        "amount": "70"
+      },
+      {
+        "ru": "ПФ руккола",
+        "en": "Rocket salad",
+        "vi": "Rau rocket (sơ chế)",
+        "amount": "10"
+      },
+      {
+        "ru": "ПФ Сегменты апельсина",
+        "en": "Orange segments",
+        "vi": "Cam tách múi (sơ chế)",
+        "amount": "50"
+      },
+      {
+        "ru": "ПФ цитрусовый соус",
+        "en": "Citrus sauce",
+        "vi": "Sốt cam chanh (sơ chế)",
+        "amount": "15"
+      },
+      {
+        "ru": "Соус бальзамик",
+        "en": "Balsamic sauce",
+        "vi": "Sốt balsamic",
+        "amount": "15"
+      },
+      {
+        "ru": "Соль",
+        "en": "Salt",
+        "vi": "Muối",
+        "amount": "2"
+      }
     ],
     "process": {
       "ru": "В тарелку выложить салат микс. Поверх рукколу. Нарезать клубнику. Распределить клубнику и сегменты апельсина по всей площади салата сверху. Полить цитрусовым соусом. На разогретую сковороду с растительным маслом и солью выложить печень(без жидкости) и обжаривать до получения хорошего колера. Глазировать печень соусом бальзамик в сковороде. Выложить печень на салат, не закрывая клубнику и апельсин. Тонкой струйкой полить салат соусом бальзамик.",
@@ -29,12 +69,42 @@
       "vi": "Salad rau củ"
     },
     "ingredients": [
-      { "ru": "ПФ огурец", "en": "Cucumber", "vi": "Dưa leo (sơ chế)", "amount": "50" },
-      { "ru": "Помидоры Черри темные", "en": "Dark cherry tomatoes", "vi": "Cà chua bi đen", "amount": "40" },
-      { "ru": "ПФ Перец болгарский", "en": "Bulgarian pepper", "vi": "Ớt chuông (sơ chế)", "amount": "40" },
-      { "ru": "ПФ Редис", "en": "Radish", "vi": "Củ cải đỏ (sơ chế)", "amount": "40" },
-      { "ru": "ПФ Соус садовый", "en": "Garden sauce", "vi": "Sốt salad vườn (sơ chế)", "amount": "50" },
-      { "ru": "Микрозелень", "en": "Microgreens", "vi": "Rau mầm", "amount": "3" }
+      {
+        "ru": "ПФ огурец",
+        "en": "Cucumber",
+        "vi": "Dưa leo (sơ chế)",
+        "amount": "50"
+      },
+      {
+        "ru": "Помидоры Черри темные",
+        "en": "Dark cherry tomatoes",
+        "vi": "Cà chua bi đen",
+        "amount": "40"
+      },
+      {
+        "ru": "ПФ Перец болгарский",
+        "en": "Bulgarian pepper",
+        "vi": "Ớt chuông (sơ chế)",
+        "amount": "40"
+      },
+      {
+        "ru": "ПФ Редис",
+        "en": "Radish",
+        "vi": "Củ cải đỏ (sơ chế)",
+        "amount": "40"
+      },
+      {
+        "ru": "ПФ Соус садовый",
+        "en": "Garden sauce",
+        "vi": "Sốt salad vườn (sơ chế)",
+        "amount": "50"
+      },
+      {
+        "ru": "Микрозелень",
+        "en": "Microgreens",
+        "vi": "Rau mầm",
+        "amount": "3"
+      }
     ],
     "process": {
       "ru": "Нарезать огурец, редис и болгарский перец на треугольники. Черри разрезать напополам и каждую половинку наискосок. Смешать все овощи с соусом. Выложить в тарелку, украсить микрозеленью. Соус (йогурт -50, чесночное масло-5, соль-1).",
@@ -50,22 +120,72 @@
       "vi": "Salad tôm"
     },
     "ingredients": [
-      { "ru": "ПФ Руккола", "en": "Rocket salad", "vi": "Rau rocket (sơ chế)", "amount": "35" },
-      { "ru": "Креветки", "en": "Shrimps", "vi": "Tôm", "amount": "80" },
-      { "ru": "Помидоры Черри темные", "en": "Dark Cherry", "vi": "Cà chua bi đen", "amount": "50" },
-      { "ru": "Сыр Пармезан", "en": "Parmesan cheese", "vi": "Phô mai Parmesan", "amount": "15" },
-      { "ru": "Соус бальзамик", "en": "Balsamic sauce", "vi": "Sốt balsamic", "amount": "5" },
-      { "ru": "ПФ Соус винегрет", "en": "Vinaigrette sauce", "vi": "Sốt vinaigrette (sơ chế)", "amount": "10" },
-      { "ru": "Соль", "en": "Salt", "vi": "Muối", "amount": "1" },
-      { "ru": "Масло растительное", "en": "Oil", "vi": "Dầu thực vật", "amount": "10" },
-      { "ru": "ПФ Чесночное масло", "en": "Garlic oil", "vi": "Dầu tỏi (sơ chế)", "amount": "5" }
+      {
+        "ru": "Салат лист",
+        "en": "Lettuce",
+        "vi": "Xà lách",
+        "amount": "80"
+      },
+      {
+        "ru": "Руккола",
+        "en": "Rocket",
+        "vi": "Rau rocket",
+        "amount": "10"
+      },
+      {
+        "ru": "Креветки",
+        "en": "Prawns",
+        "vi": "Tôm",
+        "amount": "80"
+      },
+      {
+        "ru": "Масло растительное",
+        "en": "Vegetable oil",
+        "vi": "Dầu thực vật",
+        "amount": "10"
+      },
+      {
+        "ru": "ПФ Чесночное масло",
+        "en": "Prep garlic oil",
+        "vi": "Dầu tỏi (sơ chế)",
+        "amount": "5"
+      },
+      {
+        "ru": "Соль",
+        "en": "Salt",
+        "vi": "Muối",
+        "amount": "1"
+      },
+      {
+        "ru": "Перец черный молотый",
+        "en": "Ground black pepper",
+        "vi": "Tiêu đen xay",
+        "amount": "1"
+      },
+      {
+        "ru": "ПФ Манго",
+        "en": "Prep mango",
+        "vi": "Xoài (sơ chế)",
+        "amount": "40"
+      },
+      {
+        "ru": "ПФ Соус бальзамик майо",
+        "en": "Prep balsamic mayo sauce",
+        "vi": "Sốt balsamic mayo (sơ chế)",
+        "amount": "50"
+      },
+      {
+        "ru": "Тыквенные семечки",
+        "en": "Pumpkin seeds",
+        "vi": "Hạt bí",
+        "amount": "5"
+      }
     ],
     "process": {
-      "ru": "Выложить объемно на тарелку рукколу, нарезать черри, выложить поверх рукколы. Полить соусом винегрет. Креветки обжарить с солью и чесночным маслом. Выложить на салат. Полить соус бальзамик. Посыпать сыром пармезан.",
-      "en": "Put the arugula on a plate, cut the cherry tomatoes, put it on top of the arugula. Pour the vinaigrette sauce. Fry the shrimps with salt and garlic oil. Put it on the salad. Pour the balsamic sauce. Sprinkle with Parmesan cheese.",
-      "vi": "Xếp rau rocket vào đĩa, cắt cà chua bi và đặt lên trên. Rưới sốt vinaigrette. Áp chảo tôm với muối và dầu tỏi. Đặt tôm lên salad, rưới sốt balsamic và rắc phô mai Parmesan."
-    },
-    "photo": "photos/prawn salad.png"
+      "ru": "1. Пожарить креветки на растительном масле с солью, перцем и чесночным маслом.\n2. В миске нарвать салатный лист на некрупные куски, добавить рукколу (без веток), добавить соус и перемешать рукой в перчатке либо ложкой, чтобы соус покрыл всю поверхность салата.\n3. Выложить салатный лист на тарелку, положить нарезанный манго, выложить креветки, посыпать тыквенными семечками.",
+      "en": "1. Fry the prawns in vegetable oil with salt, black pepper and garlic oil.\n2. Tear the lettuce into medium pieces in a bowl, add the rocket (stems removed), add the sauce and mix by hand with a glove or with a spoon so the sauce coats the whole salad.\n3. Place the dressed lettuce on the plate, add the cut mango, place the prawns on top, and sprinkle with pumpkin seeds.",
+      "vi": "1. Áp chảo tôm với dầu thực vật, muối, tiêu đen và dầu tỏi.\n2. Trong tô, xé xà lách thành miếng vừa, thêm rau rocket (đã bỏ cành), cho sốt vào và trộn bằng tay có đeo găng hoặc bằng thìa để sốt phủ đều toàn bộ salad.\n3. Xếp xà lách ra đĩa, cho xoài đã cắt, xếp tôm lên trên và rắc hạt bí."
+    }
   },
   {
     "name": {
@@ -74,22 +194,68 @@
       "vi": "Salad bạch tuộc ấm"
     },
     "ingredients": [
-      { "ru": "ПФ Осьминог", "en": "Prep octopus", "vi": "Bạch tuộc (sơ chế)", "amount": "70" },
-      { "ru": "ПФ стойун", "en": "Prep potatoes ctone", "vi": "Khoai tây (sơ chế)", "amount": "35" },
-      { "ru": "ПФ Салат микс", "en": "Mixed salad", "vi": "Salad trộn (sơ chế)", "amount": "80" },
-      { "ru": "Помидоры Черри темные", "en": "Dark Cherry", "vi": "Cà chua bi đen", "amount": "50" },
-      { "ru": "Сладкий чили", "en": "Sweet chilli sauce", "vi": "Sốt ớt ngọt", "amount": "15" },
-      { "ru": "Масло растительное", "en": "Oil", "vi": "Dầu thực vật", "amount": "20" },
-      { "ru": "Соль", "en": "Salt", "vi": "Muối", "amount": "2" },
-      { "ru": "ПФ Соус винегрет", "en": "Vinaigrette sauce", "vi": "Sốt vinaigrette (sơ chế)", "amount": "10" },
-      { "ru": "ПФ Чесночное масло", "en": "Garlic oil", "vi": "Dầu tỏi (sơ chế)", "amount": "5" }
+      {
+        "ru": "ПФ Осьминог",
+        "en": "Prep octopus",
+        "vi": "Bạch tuộc (sơ chế)",
+        "amount": "70"
+      },
+      {
+        "ru": "ПФ стойун",
+        "en": "Prep potatoes ctone",
+        "vi": "Khoai tây (sơ chế)",
+        "amount": "35"
+      },
+      {
+        "ru": "ПФ Салат микс",
+        "en": "Mixed salad",
+        "vi": "Salad trộn (sơ chế)",
+        "amount": "80"
+      },
+      {
+        "ru": "Помидоры Черри темные",
+        "en": "Dark Cherry",
+        "vi": "Cà chua bi đen",
+        "amount": "50"
+      },
+      {
+        "ru": "Сладкий чили",
+        "en": "Sweet chilli sauce",
+        "vi": "Sốt ớt ngọt",
+        "amount": "15"
+      },
+      {
+        "ru": "Масло растительное",
+        "en": "Oil",
+        "vi": "Dầu thực vật",
+        "amount": "20"
+      },
+      {
+        "ru": "Соль",
+        "en": "Salt",
+        "vi": "Muối",
+        "amount": "2"
+      },
+      {
+        "ru": "ПФ Соус винегрет",
+        "en": "Vinaigrette sauce",
+        "vi": "Sốt vinaigrette (sơ chế)",
+        "amount": "10"
+      },
+      {
+        "ru": "ПФ Чесночное масло",
+        "en": "Garlic oil",
+        "vi": "Dầu tỏi (sơ chế)",
+        "amount": "5"
+      }
     ],
     "process": {
-     "ru": "На плоскую тарелку выложить салатный лист, порезать томат черри (как всегда) выложить на салат микс. Полить соусом винегрет. Взять картофель (2 шт) срезать тонко края, нарезать каждый на 3 толстых монеты. Обжарить на сковороде с добавлением сливочного и чесночного масла на медленном огне, чтобы не сгорело. Выложить на тарелку. Размороженный осьминог поместить в болитор на 1-2 минуты для прогрева. Обжарить до появления красноватого колера, добавить в сковороду сладкий чили, глазировать осьминога. Выложить осьминога в тарелку, сладким чили со сковороды полить салат.",
-     "en": "Place a lettuce leaf on a flat plate, slice a cherry tomato (as always), and arrange the mixed salad on top. Drizzle with vinaigrette. Take 2 potatoes, trim the edges thinly, and cut each into 3 thick coins. Fry in a pan with butter and garlic oil over low heat to prevent burning. Place on a plate. Place the defrosted octopus in a bolitor for 1-2 minutes to heat through. Fry until reddish in color, add sweet chili to the pan, and glaze the octopus. Place the octopus on a plate and pour the sweet chili from the pan over the salad.",
-     "vi": "Xếp salad ra đĩa phẳng, thêm cà chua bi và rưới sốt vinaigrette. Cắt khoai tây thành lát dày, áp chảo với bơ và dầu tỏi ở lửa nhỏ. Làm nóng bạch tuộc 1–2 phút, áp chảo đến khi lên màu, thêm sốt ớt ngọt để áo. Xếp bạch tuộc và rưới phần sốt lên salad."
+      "ru": "На плоскую тарелку выложить салатный лист, порезать томат черри (как всегда) выложить на салат микс. Полить соусом винегрет. Взять картофель (2 шт) срезать тонко края, нарезать каждый на 3 толстых монеты. Обжарить на сковороде с добавлением сливочного и чесночного масла на медленном огне, чтобы не сгорело. Выложить на тарелку. Размороженный осьминог поместить в болитор на 1-2 минуты для прогрева. Обжарить до появления красноватого колера, добавить в сковороду сладкий чили, глазировать осьминога. Выложить осьминога в тарелку, сладким чили со сковороды полить салат.",
+      "en": "Place a lettuce leaf on a flat plate, slice a cherry tomato (as always), and arrange the mixed salad on top. Drizzle with vinaigrette. Take 2 potatoes, trim the edges thinly, and cut each into 3 thick coins. Fry in a pan with butter and garlic oil over low heat to prevent burning. Place on a plate. Place the defrosted octopus in a bolitor for 1-2 minutes to heat through. Fry until reddish in color, add sweet chili to the pan, and glaze the octopus. Place the octopus on a plate and pour the sweet chili from the pan over the salad.",
+      "vi": "Xếp salad ra đĩa phẳng, thêm cà chua bi và rưới sốt vinaigrette. Cắt khoai tây thành lát dày, áp chảo với bơ và dầu tỏi ở lửa nhỏ. Làm nóng bạch tuộc 1–2 phút, áp chảo đến khi lên màu, thêm sốt ớt ngọt để áo. Xếp bạch tuộc và rưới phần sốt lên salad."
     },
-    "photo": "photos/octopus.png"
+    "photo": "photos/octopus.png",
+    "enabled": false
   },
   {
     "name": {
@@ -98,16 +264,66 @@
       "vi": "Bò tartare"
     },
     "ingredients": [
-      { "ru": "Говядина", "en": "Beef", "vi": "Thịt bò", "amount": "100" },
-      { "ru": "Каперсы", "en": "Capers", "vi": "Nụ bạch hoa muối", "amount": "7" },
-      { "ru": "Пармезан", "en": "Parmesan", "vi": "Phô mai Parmesan", "amount": "20/10" },
-      { "ru": "Соль", "en": "Salt", "vi": "Muối", "amount": "1" },
-      { "ru": "Перец", "en": "Pepper", "vi": "Tiêu", "amount": "1" },
-      { "ru": "Масло оливковое", "en": "Olive oil", "vi": "Dầu ô liu", "amount": "10" },
-      { "ru": "Ворчестер", "en": "Worcester", "vi": "Sốt Worcestershire", "amount": "3" },
-      { "ru": "Яйцо (желток)", "en": "Egg (yolk)", "vi": "Trứng (lòng đỏ)", "amount": "1" },
-      { "ru": "Руккола", "en": "Rucola", "vi": "Rau rocket", "amount": "15" },
-      { "ru": "Бородинский (гренки)", "en": "Borodinsky (croutons)", "vi": "Bánh mì Borodinsky (bánh nướng)", "amount": "4" }
+      {
+        "ru": "Говядина",
+        "en": "Beef",
+        "vi": "Thịt bò",
+        "amount": "100"
+      },
+      {
+        "ru": "Каперсы",
+        "en": "Capers",
+        "vi": "Nụ bạch hoa muối",
+        "amount": "7"
+      },
+      {
+        "ru": "Пармезан",
+        "en": "Parmesan",
+        "vi": "Phô mai Parmesan",
+        "amount": "20/10"
+      },
+      {
+        "ru": "Соль",
+        "en": "Salt",
+        "vi": "Muối",
+        "amount": "1"
+      },
+      {
+        "ru": "Перец",
+        "en": "Pepper",
+        "vi": "Tiêu",
+        "amount": "1"
+      },
+      {
+        "ru": "Масло оливковое",
+        "en": "Olive oil",
+        "vi": "Dầu ô liu",
+        "amount": "10"
+      },
+      {
+        "ru": "Ворчестер",
+        "en": "Worcester",
+        "vi": "Sốt Worcestershire",
+        "amount": "3"
+      },
+      {
+        "ru": "Яйцо (желток)",
+        "en": "Egg (yolk)",
+        "vi": "Trứng (lòng đỏ)",
+        "amount": "1"
+      },
+      {
+        "ru": "Руккола",
+        "en": "Rucola",
+        "vi": "Rau rocket",
+        "amount": "15"
+      },
+      {
+        "ru": "Бородинский (гренки)",
+        "en": "Borodinsky (croutons)",
+        "vi": "Bánh mì Borodinsky (bánh nướng)",
+        "amount": "4"
+      }
     ],
     "process": {
       "ru": "Нарезать мясо мелким кубиком в миску. Замешать с каперсами (нарубленными максимально мелко), ворчестером, солью, перцем, маслом и 20 г пармезана. Поставить кольцо в центр тарелки, выложить в него тартар, утрамбовать. Сделать углубление под желток, выложить желток. С одной стороны по борту тарелки выложить 4 гренки веером. С противоположной стороны выложить рукколу. Снять кольцо. Посыпать все 10 г пармезана преимущественно на тартар.",
@@ -123,17 +339,72 @@
       "vi": "KHAI VỊ ANTIPASTI"
     },
     "ingredients": [
-      { "ru": "Маслины", "en": "Black olives", "vi": "Quả oliu đen", "amount": "15" },
-      { "ru": "Сыр моцарелла", "en": "Mozzarella cheese", "vi": "Phô mai Mozzarella", "amount": "100" },
-      { "ru": "Хлеб чиабатта", "en": "Ciabatta bread", "vi": "Bánh mì Ciabatta", "amount": "80" },
-      { "ru": "Орех фундук", "en": "Hazelnut", "vi": "Hạt phỉ", "amount": "15" },
-      { "ru": "ПФ Руккола", "en": "Prep Arugula", "vi": "Rau cải xoăn Rucola (sơ chế)", "amount": "5" },
-      { "ru": "ПФ Вяленые томаты", "en": "Prep Sun-dried tomatoes", "vi": "Cà chua sấy (sơ chế)", "amount": "30" },
-      { "ru": "ПФ соус горгонзола", "en": "Prep Gorgonzola sauce", "vi": "Sốt phô mai Gorgonzola (sơ chế)", "amount": "30" },
-      { "ru": "Семена тыквы", "en": "Pumpkin seeds", "vi": "Hạt bí", "amount": "5" },
-      { "ru": "Мед", "en": "Honey", "vi": "Mật ong", "amount": "30" },
-      { "ru": "Хлеб бородинский", "en": "Borodinsky bread", "vi": "Bánh mì đen Borodinsky", "amount": "30" },
-      { "ru": "Ветчина парма", "en": "Parma ham", "vi": "Thịt muối Parma ham", "amount": "20" }
+      {
+        "ru": "Маслины",
+        "en": "Black olives",
+        "vi": "Quả oliu đen",
+        "amount": "15"
+      },
+      {
+        "ru": "Сыр моцарелла",
+        "en": "Mozzarella cheese",
+        "vi": "Phô mai Mozzarella",
+        "amount": "100"
+      },
+      {
+        "ru": "Хлеб чиабатта",
+        "en": "Ciabatta bread",
+        "vi": "Bánh mì Ciabatta",
+        "amount": "80"
+      },
+      {
+        "ru": "Орех фундук",
+        "en": "Hazelnut",
+        "vi": "Hạt phỉ",
+        "amount": "15"
+      },
+      {
+        "ru": "ПФ Руккола",
+        "en": "Prep Arugula",
+        "vi": "Rau cải xoăn Rucola (sơ chế)",
+        "amount": "5"
+      },
+      {
+        "ru": "ПФ Вяленые томаты",
+        "en": "Prep Sun-dried tomatoes",
+        "vi": "Cà chua sấy (sơ chế)",
+        "amount": "30"
+      },
+      {
+        "ru": "ПФ соус горгонзола",
+        "en": "Prep Gorgonzola sauce",
+        "vi": "Sốt phô mai Gorgonzola (sơ chế)",
+        "amount": "30"
+      },
+      {
+        "ru": "Семена тыквы",
+        "en": "Pumpkin seeds",
+        "vi": "Hạt bí",
+        "amount": "5"
+      },
+      {
+        "ru": "Мед",
+        "en": "Honey",
+        "vi": "Mật ong",
+        "amount": "30"
+      },
+      {
+        "ru": "Хлеб бородинский",
+        "en": "Borodinsky bread",
+        "vi": "Bánh mì đen Borodinsky",
+        "amount": "30"
+      },
+      {
+        "ru": "Ветчина парма",
+        "en": "Parma ham",
+        "vi": "Thịt muối Parma ham",
+        "amount": "20"
+      }
     ],
     "process": {
       "ru": "Заранее приготовленный соус разогреть и поместить в соусник. Гренки нарезать и прогреть в печи. Сыр нарезать. Пармскую ветчину порвать на 4–6 кусочков и объемно выложить на тарелку. Остальные ингредиенты выложить на тарелку согласно фото.",
@@ -141,5 +412,61 @@
       "vi": "Hâm nóng sốt đã chuẩn bị sẵn rồi cho vào chén sốt. Cắt lát bánh mì và làm nóng trong lò. Cắt nhỏ phô mai. Xé thịt muối Parma thành 4–6 miếng rồi xếp lên đĩa để tạo độ phồng. Các nguyên liệu còn lại xếp lên đĩa theo như hình ảnh."
     },
     "photo": "photos/antipasti.png"
+  },
+  {
+    "name": {
+      "ru": "Зелёный салат",
+      "en": "Green Salad",
+      "vi": "Salad xanh"
+    },
+    "ingredients": [
+      {
+        "ru": "Салат лист",
+        "en": "Lettuce",
+        "vi": "Xà lách",
+        "amount": "80"
+      },
+      {
+        "ru": "Руккола",
+        "en": "Rocket",
+        "vi": "Rau rocket",
+        "amount": "10"
+      },
+      {
+        "ru": "Томат черри",
+        "en": "Cherry tomatoes",
+        "vi": "Cà chua bi",
+        "amount": "60"
+      },
+      {
+        "ru": "Оливки",
+        "en": "Olives",
+        "vi": "Oliu",
+        "amount": "5"
+      },
+      {
+        "ru": "Тыквенные семечки",
+        "en": "Pumpkin seeds",
+        "vi": "Hạt bí",
+        "amount": "5"
+      },
+      {
+        "ru": "Масло оливковое",
+        "en": "Olive oil",
+        "vi": "Dầu ô liu",
+        "amount": "30"
+      },
+      {
+        "ru": "ПФ Соус песто",
+        "en": "Prep pesto sauce",
+        "vi": "Sốt pesto (sơ chế)",
+        "amount": "20"
+      }
+    ],
+    "process": {
+      "ru": "1. Смешать в миске оливковое масло и песто.\n2. Салатный лист нарвать на некрупные куски, добавить рукколу (без веток). Смешать в миске с соусом рукой в перчатке либо ложкой, чтобы соус покрыл всю поверхность салата, выложить на тарелку.\n3. Оливки и томаты нарезать напополам наискосок, выложить на салатный лист.\n4. Посыпать тыквенными семечками.",
+      "en": "1. Mix the olive oil and pesto in a bowl.\n2. Tear the lettuce into medium pieces, add the rocket (stems removed). Mix in the bowl with the sauce by hand with a glove or with a spoon so the sauce coats the whole salad, then place on the plate.\n3. Cut the olives and tomatoes in half on the diagonal and place them on the lettuce.\n4. Sprinkle with pumpkin seeds.",
+      "vi": "1. Trộn dầu ô liu và sốt pesto trong tô.\n2. Xé xà lách thành miếng vừa, thêm rau rocket (đã bỏ cành). Trộn trong tô với sốt bằng tay có đeo găng hoặc bằng thìa để sốt phủ đều toàn bộ salad, rồi xếp ra đĩa.\n3. Cắt oliu và cà chua bi làm đôi theo đường chéo, xếp lên xà lách.\n4. Rắc hạt bí."
+    }
   }
 ]

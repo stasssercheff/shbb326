@@ -1,15 +1,50 @@
 [
   {
-    "name": { "ru": "Теплый салат с печенью", "en": "Warm Liver Salad" },
+    "name": {
+      "ru": "Теплый салат с печенью",
+      "en": "Warm Liver Salad"
+    },
     "ingredients": [
-      { "ru": "ПФ Печень", "en": "Liver", "amount": "-" },
-      { "ru": "ПФ Клубника", "en": "Strawberry", "amount": "-" },
-      { "ru": "ПФ Салат микс", "en": "Mixed salad", "amount": "-" },
-      { "ru": "ПФ руккола", "en": "Rocket salad", "amount": "-" },
-      { "ru": "ПФ Сегменты апельсина", "en": "Orange segments", "amount": "-" },
-      { "ru": "ПФ цитрусовый соус", "en": "Citrus sauce", "amount": "-" },
-      { "ru": "Соус бальзамик", "en": "Balsamic sauce", "amount": "-" },
-      { "ru": "Соль", "en": "Salt", "amount": "-" }
+      {
+        "ru": "ПФ Печень",
+        "en": "Liver",
+        "amount": "-"
+      },
+      {
+        "ru": "ПФ Клубника",
+        "en": "Strawberry",
+        "amount": "-"
+      },
+      {
+        "ru": "ПФ Салат микс",
+        "en": "Mixed salad",
+        "amount": "-"
+      },
+      {
+        "ru": "ПФ руккола",
+        "en": "Rocket salad",
+        "amount": "-"
+      },
+      {
+        "ru": "ПФ Сегменты апельсина",
+        "en": "Orange segments",
+        "amount": "-"
+      },
+      {
+        "ru": "ПФ цитрусовый соус",
+        "en": "Citrus sauce",
+        "amount": "-"
+      },
+      {
+        "ru": "Соус бальзамик",
+        "en": "Balsamic sauce",
+        "amount": "-"
+      },
+      {
+        "ru": "Соль",
+        "en": "Salt",
+        "amount": "-"
+      }
     ],
     "process": {
       "ru": "В тарелку выложить салат микс. Поверх рукколу. Нарезать клубнику. Распределить клубнику и сегменты апельсина по всей площади салата сверху. Полить цитрусовым соусом. На разогретую сковороду с растительным маслом и солью выложить печень(без жидкости) и обжаривать до получения хорошего колера. Глазировать печень соусом бальзамик в сковороде. Выложить печень на салат, не закрывая клубнику и апельсин. Тонкой струйкой полить салат соусом бальзамик.",
@@ -18,14 +53,41 @@
     "photo": "../dishes/photos/liver salad.png"
   },
   {
-    "name": { "ru": "Овощной салат", "en": "Vegetable Salad" },
+    "name": {
+      "ru": "Овощной салат",
+      "en": "Vegetable Salad"
+    },
     "ingredients": [
-      { "ru": "ПФ огурец", "en": "Cucumber", "amount": "-" },
-      { "ru": "Помидоры Черри темные", "en": "Dark cherry tomatoes", "amount": "-" },
-      { "ru": "ПФ Перец болгарский", "en": "Bulgarian pepper", "amount": "-" },
-      { "ru": "ПФ Редис", "en": "Radish", "amount": "-" },
-      { "ru": "ПФ Соус садовый", "en": "Garden sauce", "amount": "-" },
-      { "ru": "Микрозелень", "en": "Microgreens", "amount": "-" }
+      {
+        "ru": "ПФ огурец",
+        "en": "Cucumber",
+        "amount": "-"
+      },
+      {
+        "ru": "Помидоры Черри темные",
+        "en": "Dark cherry tomatoes",
+        "amount": "-"
+      },
+      {
+        "ru": "ПФ Перец болгарский",
+        "en": "Bulgarian pepper",
+        "amount": "-"
+      },
+      {
+        "ru": "ПФ Редис",
+        "en": "Radish",
+        "amount": "-"
+      },
+      {
+        "ru": "ПФ Соус садовый",
+        "en": "Garden sauce",
+        "amount": "-"
+      },
+      {
+        "ru": "Микрозелень",
+        "en": "Microgreens",
+        "amount": "-"
+      }
     ],
     "process": {
       "ru": "Нарезать огурец, редис и болгарский перец на треугольники. Черри разрезать напополам и каждую половинку наискосок. Смешать все овощи с соусом. Выложить в тарелку, украсить микрозеленью. Соус (йогурт -50, чесночное масло-5, соль-1).",
@@ -34,56 +96,182 @@
     "photo": "../dishes/photos/vegitable salad.png"
   },
   {
-    "name": { "ru": "Салат с креветками", "en": "Prawn Salad" },
+    "name": {
+      "ru": "Салат с креветками",
+      "en": "Prawn Salad"
+    },
     "ingredients": [
-      { "ru": "ПФ Руккола", "en": "Rocket salad", "amount": "-" },
-      { "ru": "Креветки", "en": "Shrimps", "amount": "-" },
-      { "ru": "Помидоры Черри темные", "en": "Dark Cherry", "amount": "-" },
-      { "ru": "Сыр Пармезан", "en": "Parmesan cheese", "amount": "-" },
-      { "ru": "Соус бальзамик", "en": "Balsamic sauce", "amount": "-" },
-      { "ru": "ПФ Соус винегрет", "en": "Vinaigrette sauce", "amount": "-" },
-      { "ru": "Соль", "en": "Salt", "amount": "-" },
-      { "ru": "Масло растительное", "en": "Oil", "amount": "-" },
-      { "ru": "ПФ Чесночное масло", "en": "Garlic oil", "amount": "-" }
+      {
+        "ru": "Салат лист",
+        "en": "Lettuce",
+        "amount": "80"
+      },
+      {
+        "ru": "Руккола",
+        "en": "Rocket",
+        "amount": "10"
+      },
+      {
+        "ru": "Креветки",
+        "en": "Prawns",
+        "amount": "80"
+      },
+      {
+        "ru": "Масло растительное",
+        "en": "Vegetable oil",
+        "amount": "10"
+      },
+      {
+        "ru": "ПФ Чесночное масло",
+        "en": "Prep garlic oil",
+        "amount": "5"
+      },
+      {
+        "ru": "Соль",
+        "en": "Salt",
+        "amount": "1"
+      },
+      {
+        "ru": "Перец черный молотый",
+        "en": "Ground black pepper",
+        "amount": "1"
+      },
+      {
+        "ru": "ПФ Манго",
+        "en": "Prep mango",
+        "amount": "40"
+      },
+      {
+        "ru": "ПФ Соус бальзамик майо",
+        "en": "Prep balsamic mayo sauce",
+        "amount": "50"
+      },
+      {
+        "ru": "Тыквенные семечки",
+        "en": "Pumpkin seeds",
+        "amount": "5"
+      }
     ],
     "process": {
-      "ru": "Выложить объемно на тарелку рукколу, нарезать черри, выложить поверх рукколы. Полить соусом винегрет. Креветки обжарить с солью и чесночным маслом. Выложить на салат. Полить соус бальзамик. Посыпать сыром пармезан.",
-      "en": "Put the arugula on a plate, cut the cherry tomatoes, put it on top of the arugula. Pour the vinaigrette sauce. Fry the shrimps with salt and garlic oil. Put it on the salad. Pour the balsamic sauce. Sprinkle with Parmesan cheese."
-    },
-    "photo": "../dishes/photos/prawn salad.png"
+      "ru": "1. Пожарить креветки на растительном масле с солью, перцем и чесночным маслом.\n2. В миске нарвать салатный лист на некрупные куски, добавить рукколу (без веток), добавить соус и перемешать рукой в перчатке либо ложкой, чтобы соус покрыл всю поверхность салата.\n3. Выложить салатный лист на тарелку, положить нарезанный манго, выложить креветки, посыпать тыквенными семечками.",
+      "en": "1. Fry the prawns in vegetable oil with salt, black pepper and garlic oil.\n2. Tear the lettuce into medium pieces in a bowl, add the rocket (stems removed), add the sauce and mix by hand with a glove or with a spoon so the sauce coats the whole salad.\n3. Place the dressed lettuce on the plate, add the cut mango, place the prawns on top, and sprinkle with pumpkin seeds."
+    }
   },
   {
-    "name": { "ru": "Теплый салат с осьминогом", "en": "Octopus Salad" },
+    "name": {
+      "ru": "Теплый салат с осьминогом",
+      "en": "Octopus Salad"
+    },
     "ingredients": [
-      { "ru": "ПФ Осьминог", "en": "Prep octopus", "amount": "-" },
-      { "ru": "ПФ стойун", "en": "Prep potatoes ctone", "amount": "-" },
-      { "ru": "ПФ Салат микс", "en": "Mixed salad", "amount": "-" },
-      { "ru": "Помидоры Черри темные", "en": "Dark Cherry", "amount": "-" },
-      { "ru": "Сладкий чили", "en": "Sweet chilli sauce", "amount": "-" },
-      { "ru": "Масло растительное", "en": "Oil", "amount": "-" },
-      { "ru": "Соль", "en": "Salt", "amount": "-" },
-      { "ru": "ПФ Соус винегрет", "en": "Vinaigrette sauce", "amount": "-" },
-      { "ru": "ПФ Чесночное масло", "en": "Garlic oil", "amount": "-" }
+      {
+        "ru": "ПФ Осьминог",
+        "en": "Prep octopus",
+        "amount": "-"
+      },
+      {
+        "ru": "ПФ стойун",
+        "en": "Prep potatoes ctone",
+        "amount": "-"
+      },
+      {
+        "ru": "ПФ Салат микс",
+        "en": "Mixed salad",
+        "amount": "-"
+      },
+      {
+        "ru": "Помидоры Черри темные",
+        "en": "Dark Cherry",
+        "amount": "-"
+      },
+      {
+        "ru": "Сладкий чили",
+        "en": "Sweet chilli sauce",
+        "amount": "-"
+      },
+      {
+        "ru": "Масло растительное",
+        "en": "Oil",
+        "amount": "-"
+      },
+      {
+        "ru": "Соль",
+        "en": "Salt",
+        "amount": "-"
+      },
+      {
+        "ru": "ПФ Соус винегрет",
+        "en": "Vinaigrette sauce",
+        "amount": "-"
+      },
+      {
+        "ru": "ПФ Чесночное масло",
+        "en": "Garlic oil",
+        "amount": "-"
+      }
     ],
     "process": {
       "ru": "На плоскую тарелку выложить салатный лист, порезать томат черри (как всегда) выложить на салат микс. Полить соусом винегрет. Взять картофель (2 шт) срезать тонко края, нарезать каждый на 3 толстых монеты. Обжарить на сковороде с добавлением сливочного и чесночного масла на медленном огне, чтобы не сгорело. Выложить на тарелку. Размороженный осьминог поместить в болитор на 1-2 минуты для прогрева. Обжарить до появления красноватого колера, добавить в сковороду сладкий чили, глазировать осьминога. Выложить осьминога в тарелку, сладким чили со сковороды полить салат.",
       "en": "Place a lettuce leaf on a flat plate, slice a cherry tomato (as always), and arrange the mixed salad on top. Drizzle with vinaigrette. Take 2 potatoes, trim the edges thinly, and cut each into 3 thick coins. Fry in a pan with butter and garlic oil over low heat to prevent burning. Place on a plate. Place the defrosted octopus in a bolitor for 1-2 minutes to heat through. Fry until reddish in color, add sweet chili to the pan, and glaze the octopus. Place the octopus on a plate and pour the sweet chili from the pan over the salad."
     },
-    "photo": "../dishes/photos/octopus.png"
+    "photo": "../dishes/photos/octopus.png",
+    "enabled": false
   },
   {
-    "name": { "ru": "Тартар", "en": "Tartar" },
+    "name": {
+      "ru": "Тартар",
+      "en": "Tartar"
+    },
     "ingredients": [
-      { "ru": "Говядина", "en": "Beef", "amount": "-" },
-      { "ru": "Каперсы", "en": "Capers", "amount": "-" },
-      { "ru": "Пармезан", "en": "Parmesan", "amount": "-" },
-      { "ru": "Соль", "en": "Salt", "amount": "-" },
-      { "ru": "Перец", "en": "Pepper", "amount": "-" },
-      { "ru": "Масло оливковое", "en": "Olive oil", "amount": "-" },
-      { "ru": "Ворчестер", "en": "Worcester", "amount": "-" },
-      { "ru": "Яйцо (желток)", "en": "Egg (yolk)", "amount": "-" },
-      { "ru": "Руккола", "en": "Rucola", "amount": "-" },
-      { "ru": "Бородинский (гренки)", "en": "Borodinsky (croutons)", "amount": "-" }
+      {
+        "ru": "Говядина",
+        "en": "Beef",
+        "amount": "-"
+      },
+      {
+        "ru": "Каперсы",
+        "en": "Capers",
+        "amount": "-"
+      },
+      {
+        "ru": "Пармезан",
+        "en": "Parmesan",
+        "amount": "-"
+      },
+      {
+        "ru": "Соль",
+        "en": "Salt",
+        "amount": "-"
+      },
+      {
+        "ru": "Перец",
+        "en": "Pepper",
+        "amount": "-"
+      },
+      {
+        "ru": "Масло оливковое",
+        "en": "Olive oil",
+        "amount": "-"
+      },
+      {
+        "ru": "Ворчестер",
+        "en": "Worcester",
+        "amount": "-"
+      },
+      {
+        "ru": "Яйцо (желток)",
+        "en": "Egg (yolk)",
+        "amount": "-"
+      },
+      {
+        "ru": "Руккола",
+        "en": "Rucola",
+        "amount": "-"
+      },
+      {
+        "ru": "Бородинский (гренки)",
+        "en": "Borodinsky (croutons)",
+        "amount": "-"
+      }
     ],
     "process": {
       "ru": "Нарезать мясо мелким кубиком в миску. Замешать с каперсами (нарубленными максимально мелко), ворчестером, солью, перцем, маслом и 20 г пармезана. Поставить кольцо в центр тарелки, выложить в него тартар, утрамбовать. Сделать углубление под желток, выложить желток. С одной стороны по борту тарелки выложить 4 гренки веером. С противоположной стороны выложить рукколу. Снять кольцо. Посыпать все 10 г пармезана преимущественно на тартар.",
@@ -92,18 +280,83 @@
     "photo": "../dishes/photos/tartar.png"
   },
   {
-    "name": { "ru": "Жюльен", "en": "Julien" },
+    "name": {
+      "ru": "Жюльен",
+      "en": "Julien"
+    },
     "ingredients": [
-      { "ru": "ПФ Жульен", "en": "PF Julien", "amount": "-" },
-      { "ru": "Моцарелла (тертая)", "en": "Mozzarella (grated)", "amount": "-" },
-      { "ru": "Пармезан", "en": "Parmesan", "amount": "-" },
-      { "ru": "Белая чиабатта", "en": "White ciabatta", "amount": "-" }
+      {
+        "ru": "ПФ Жульен",
+        "en": "PF Julien",
+        "amount": "-"
+      },
+      {
+        "ru": "Моцарелла (тертая)",
+        "en": "Mozzarella (grated)",
+        "amount": "-"
+      },
+      {
+        "ru": "Пармезан",
+        "en": "Parmesan",
+        "amount": "-"
+      },
+      {
+        "ru": "Белая чиабатта",
+        "en": "White ciabatta",
+        "amount": "-"
+      }
     ],
     "process": {
       "ru": "ПФ Жульен поместить в горячую воду для оттаивания и прогрева. Гренки из чиабатты (0.2-0.3 см толщиной, нарезкой в длину батона) поместить в печь на 4-6 мин для подсыхания. В керамический соусник выложить Жульен, посыпать сверху моцареллу. Горелкой растопить сыр до золотистой корочки. Поместить гренки веером сбоку. Посыпать все пармезаном.",
       "en": "Place the Prep Julienne in hot water to defrost and warm up. Place the ciabatta croutons (0.2-0.3 cm thick, cut along the length of the loaf) in the oven for 4-6 minutes to dry. Place the Julienne in a ceramic sauceboat, sprinkle mozzarella on top. Melt the cheese with a blowtorch until golden brown. Place the croutons on the side in a fan shape. Sprinkle everything with Parmesan."
     },
     "photo": "../dishes/photos/jouliene.png"
+  },
+  {
+    "name": {
+      "ru": "Зелёный салат",
+      "en": "Green Salad"
+    },
+    "ingredients": [
+      {
+        "ru": "Салат лист",
+        "en": "Lettuce",
+        "amount": "80"
+      },
+      {
+        "ru": "Руккола",
+        "en": "Rocket",
+        "amount": "10"
+      },
+      {
+        "ru": "Томат черри",
+        "en": "Cherry tomatoes",
+        "amount": "60"
+      },
+      {
+        "ru": "Оливки",
+        "en": "Olives",
+        "amount": "5"
+      },
+      {
+        "ru": "Тыквенные семечки",
+        "en": "Pumpkin seeds",
+        "amount": "5"
+      },
+      {
+        "ru": "Масло оливковое",
+        "en": "Olive oil",
+        "amount": "30"
+      },
+      {
+        "ru": "ПФ Соус песто",
+        "en": "Prep pesto sauce",
+        "amount": "20"
+      }
+    ],
+    "process": {
+      "ru": "1. Смешать в миске оливковое масло и песто.\n2. Салатный лист нарвать на некрупные куски, добавить рукколу (без веток). Смешать в миске с соусом рукой в перчатке либо ложкой, чтобы соус покрыл всю поверхность салата, выложить на тарелку.\n3. Оливки и томаты нарезать напополам наискосок, выложить на салатный лист.\n4. Посыпать тыквенными семечками.",
+      "en": "1. Mix the olive oil and pesto in a bowl.\n2. Tear the lettuce into medium pieces, add the rocket (stems removed). Mix in the bowl with the sauce by hand with a glove or with a spoon so the sauce coats the whole salad, then place on the plate.\n3. Cut the olives and tomatoes in half on the diagonal and place them on the lettuce.\n4. Sprinkle with pumpkin seeds."
+    }
   }
 ]
-    

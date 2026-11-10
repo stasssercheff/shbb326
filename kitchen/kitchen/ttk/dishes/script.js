@@ -15,11 +15,11 @@ function goBack() {
 
 // ==== Пути к JSON-файлам ====
 const dataFiles = {
-  breakfast: 'data/breakfast.json',
-  soup: 'data/soup.json',
-  salad: 'data/salad.json',
-  main: 'data/main.json',
-  sandwich: 'data/sandwich.json'
+  breakfast: 'data/breakfast.json?v=20261110-1',
+  soup: 'data/soup.json?v=20261110-1',
+  salad: 'data/salad.json?v=20261110-1',
+  main: 'data/main.json?v=20261110-1',
+  sandwich: 'data/sandwich.json?v=20261110-1'
 };
 
 // ==== Модалка для фото ====
@@ -157,10 +157,11 @@ async function loadSection(section) {
     const response = await fetch(dataFiles[section]);
     if (!response.ok) throw new Error('Ошибка загрузки JSON: ' + section);
     const sectionData = await response.json();
+    const visibleData = (sectionData || []).filter(dish => dish.enabled !== false);
 
     const tblContainer = document.createElement('div');
     tblContainer.className = 'table-container';
-    tblContainer.appendChild(createTable(sectionData));
+    tblContainer.appendChild(createTable(visibleData));
     panel.appendChild(tblContainer);
 
     const photoModal = createPhotoModal();
