@@ -568,6 +568,18 @@
   "vi": "Bánh sừng bò dừa từ hôm qua"
 },
 
+"tangerine_panna_cotta": {
+  "ru": "Панакота мандариновая",
+  "en": "Mandarin panna cotta",
+  "vi": "Panna cotta quýt"
+},
+
+"tangerine_panna_cotta_yesterday": {
+  "ru": "Панакота мандариновая со вчера",
+  "en": "Mandarin panna cotta from yesterday",
+  "vi": "Panna cotta quýt từ hôm qua"
+},
+
 "pumpkin_panna_cotta": {
   "ru": "Панакота тыква",
   "en": "Pumpkin panna cotta",
@@ -602,6 +614,30 @@
   "ru": "Манго корпусное со вчера",
   "en": "Mango cake from yesterday",
   "vi": "Bánh xoài từ hôm qua"
+},
+
+"tree_body": {
+  "ru": "Корпусное ёлка",
+  "en": "Christmas tree entremet",
+  "vi": "Bánh cây thông"
+},
+
+"tree_body_yesterday": {
+  "ru": "Корпусное ёлка со вчера",
+  "en": "Christmas tree entremet from yesterday",
+  "vi": "Bánh cây thông từ hôm qua"
+},
+
+"gift_box": {
+  "ru": "Подарочная коробка",
+  "en": "Gift box",
+  "vi": "Hộp quà"
+},
+
+"gift_box_yesterday": {
+  "ru": "Подарочная коробка со вчера",
+  "en": "Gift box from yesterday",
+  "vi": "Hộp quà từ hôm qua"
 },
 
   "cheesecake": {
