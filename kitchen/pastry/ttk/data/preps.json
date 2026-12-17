@@ -197,7 +197,8 @@
         "ru": "Для сырной массы крем-чиз, сахар, арахисовую пасту, сливки и крахмал соединить в емкости и пробить блендером, затем ввести яйца, еще раз пробить блендером. Отстучать массу от лишнего воздуха внутри так, чтобы не было пузырей. Вылить на основу и выпекать 1 час и 30 минут при 120 градусах со скоростью вентилятора 5. Полностью остудить при комнатной температуре, потом обязательно убрать в холодильник на 12 часов до полного созревания.",
         "en": "For the cheese mass, combine cream cheese, sugar, peanut butter, cream and starch in a container and beat with a blender, then add eggs, beat with a blender again. Beat the mass from excess air inside so that there are no bubbles. Pour onto the base and bake for 1 hour and 30 minutes at 120 degrees with a fan speed of 5. Cool completely at room temperature, then be sure to put in the refrigerator for 12 hours until fully ripened.",
         "vi": "Đối với hỗn hợp phô mai, kết hợp phô mai kem, đường, bơ đậu phộng, kem tươi và tinh bột trong một cái tô và xay bằng máy xay, sau đó thêm trứng, xay lại một lần nữa. Gõ nhẹ hỗn hợp để loại bỏ bọt khí. Đổ lên đế và nướng trong 1 giờ 30 phút ở 120 độ với tốc độ quạt là 5. Để nguội hoàn toàn ở nhiệt độ phòng, sau đó nhất thiết phải để trong tủ lạnh trong 12 giờ cho đến khi chín hoàn toàn."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -240,7 +241,8 @@
         "ru": "Перемолоть в блендере печенье в крошку. К этой же крошке добавить молотый арахис, влить молоко и замесить из этой массы «тесто», должна получиться довольно липкая масса. Выложить всю эту массу в разъемную форму (диаметр 20см), утрамбовать с помощью стакана через пергамент (сделать дно и бока) убрать эту заготовку в морозилку на полчаса.",
         "en": "Grind the cookies into crumbs in a blender. Add ground peanuts to the same crumbs, pour in milk and knead \"dough\" from this mass, it should be a fairly sticky mass. Put all this mass into a springform pan (diameter 20cm), tamp it down with a glass through parchment (make the bottom and sides) and put this blank in the freezer for half an hour.",
         "vi": "Xay bánh quy thành vụn trong máy xay. Thêm đậu phộng xay vào cùng vụn đó, đổ sữa vào và nhào thành \"bột\", hỗn hợp thu được phải khá dính. Cho toàn bộ hỗn hợp này vào khuôn tháo rời (đường kính 20cm), nén chặt bằng đáy ly qua giấy nến (tạo đáy và thành bánh), cho phần cốt này vào ngăn đá trong nửa giờ."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -290,7 +292,8 @@
         "ru": "На готовую основу выложить сырную массу. Выпекать при низкой температуре до готовности.",
         "en": "Pour the cheese mass onto the prepared base. Bake at a low temperature until set.",
         "vi": "Đổ hỗn hợp phô mai lên đế đã chuẩn bị. Nướng ở nhiệt độ thấp cho đến khi chín."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -731,7 +734,8 @@
         "ru": "Кипятим пюре и выливаем на шоколад и пектин, размешиваем до однородности. Отставляем и даем остыть до 30 градусов (комнатной температуры). Сливки взбиваем до мягких пиков (густая сметана, на венчике не остается, но уже схватывается и полосит на поверхности). Смешиваем с йогуртом и смесью шоколада, пюре и желатина.",
         "en": "Boil the puree and pour it over the chocolate and pectin, stir until smooth. Set aside and let cool to 30 degrees (room temperature). Whip the cream to soft peaks (thick sour cream consistency, it doesn't stick to the whisk but already holds its shape and leaves tracks on the surface). Mix with the yogurt and the chocolate-puree-gelatin mixture.",
         "vi": "Đun sôi dâu tây xay nhuyễn rồi đổ lên sô-cô-la và pectin đã ngâm mềm, khuấy đều cho đến khi mịn mượt. Để riêng và để nguội xuống 30 độ C (nhiệt độ phòng). Đánh kem tươi đến khi tạo bông mềm (độ đặc như váng sữa chua dày, không dính trên phới đánh trứng nhưng đã bắt đầu định hình và để lại vân trên bề mặt). Trộn đều với sữa chua và hỗn hợp sô-cô-la, dâu tây xay, gelatin."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -774,7 +778,8 @@
         "ru": "",
         "en": "",
         "vi": ""
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -810,7 +815,8 @@
         "ru": "",
         "en": "",
         "vi": ""
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -867,7 +873,8 @@
         "ru": "Яичный белок взбить с сахарной пудрой(сахар предварительно помололось в пудру и просеять через сито), солью и лимонной кислотой, взбиваем 10-15 минут, в конце вводим кукурузный крахмал...",
         "en": "Whip the egg white with powdered sugar (pre-ground the sugar into powder and sift through a sieve), salt, and citric acid...",
         "vi": "Đánh lòng trắng trứng với đường bột (xay đường thành bột và rây qua rây), muối và axit citric khoảng 10–15 phút, sau đó thêm tinh bột ngô..."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -917,7 +924,8 @@
         "ru": "В емкость отделить желтки, добавить сахар и растереть. В сотейнике подогреть лаймовый сок не доводя до кипения. Плавно вводим сок в желтки постоянно помешивая образуя термический шок (сразу горячий сок не вливаем, т.к. желтки свернуться и сварятся), переливаем обратно в сотейник и варим на медленном огне до загустения (примерно 1-2 минуты). Процедить через сито. Ввести сливочное масло, пробить блендером. Переложить курд в контейнер и дать стабилизироваться в холодильнике минимум 3 часа.",
         "en": "Separate the yolks into a bowl, add sugar and whisk together. Heat the lime juice in a saucepan without bringing it to a boil. Gradually pour the juice into the yolks while stirring constantly to create a thermal shock (do not pour hot juice all at once, otherwise the yolks will curdle and cook), pour back into the saucepan and cook over low heat until thickened (about 1-2 minutes). Strain through a sieve. Add butter, blend with an immersion blender. Transfer the curd to a container and let it stabilize in the refrigerator for at least 3 hours.",
         "vi": "Tách lòng đỏ trứng vào tô, thêm đường và đánh đều. Đun nóng nước cốt chanh trong quánh nhưng không để sôi. Từ từ rót nước cốt chanh vào lòng đỏ trứng, khuấy đều liên tục để tạo sốc nhiệt (không đổ hết nước cốt nóng vào một lúc vì lòng đỏ sẽ bị vón cục và chín), đổ ngược lại vào quánh và đun trên lửa nhỏ cho đến khi đặc lại (khoảng 1-2 phút). Lọc qua rây. Thêm bơ vào và dùng máy xay cầm tay xay mịn. Chuyển sốt kem vào hộp và để ổn định trong tủ lạnh ít nhất 3 giờ."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -953,7 +961,8 @@
         "ru": "",
         "en": "",
         "vi": ""
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -1003,7 +1012,8 @@
         "ru": "На готовое безе отсадить через розочку крем (оставляя в центре углубление), в центр поверх крема отсадить курд, украсить декором.",
         "en": "Pipe the cream onto the finished meringue using a star nozzle (leaving a well in the center), pipe the curd into the center on top of the cream, and garnish with decorations.",
         "vi": "Bắt kem lên cốt bánh meringue đã chuẩn bị bằng đuôi bắt bông hồng (để lại một khoảng lõm ở giữa), bắt sốt kem chanh vào giữa ngay trên lớp kem, sau đó trang trí bằng các phụ kiện décor."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -1060,7 +1070,8 @@
         "ru": "Поместить все ингредиенты кроме крахмала в кастрюлю, проварить, пробить блендером, добавить крахмал, пробить блендером. Дать немного остыть, расфасовать по вакуумным пакетам.",
         "en": "Place all ingredients except starch in a saucepan, boil, blend, add starch, blend. Let cool slightly, pack into vacuum bags.",
         "vi": "Cho tất cả nguyên liệu trừ tinh bột vào nồi, đun sôi rồi xay bằng máy xay cầm tay. Thêm tinh bột và xay lại. Để nguội nhẹ rồi đóng gói vào túi hút chân không."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -1124,7 +1135,8 @@
         "ru": "В дежу для миксера просеять муку, соду, и сахарную пудру, мелкую соль, добавить холодное сливочное масло и произвести замес теста до состояния крошки, далее ввести яичные желтки, замесить однородное песочное тесто, разделить на части, завернуть в пленку и убрать на холод на 30-40 минут. Отпекать при 200 градусах 15-20 минут",
         "en": "In a mixer bowl, sift flour, baking soda, and powdered sugar, add fine salt, cold butter and knead the dough until crumbly, then add egg yolks, knead a homogeneous shortcrust pastry, divide into portions, wrap in film and refrigerate for 30-40 minutes. Bake at 200 degrees for 15-20 minutes",
         "vi": "Rây bột mì, baking soda và đường bột vào cối trộn, thêm muối mịn và bơ lạnh, trộn đến khi thành dạng vụn. Sau đó thêm lòng đỏ trứng và nhào thành bột shortcrust đồng nhất. Chia phần, bọc màng và để lạnh 30–40 phút. Nướng ở 200°C trong 15–20 phút."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -1188,7 +1200,8 @@
         "ru": "Сахар карамелизовать, добавить сироп глюкозы, и горячие сливки уварить, дать остыть до 55-40 градусов и ввести соль и сливочное масло.",
         "en": "Caramelize the sugar, add glucose syrup, boil the hot cream, let cool to 55-40 degrees and add salt and butter.",
         "vi": "Đun đường đến khi thành caramel, thêm siro glucose và kem nóng, nấu sôi. Để nguội đến 55–40°C rồi thêm muối và bơ."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -1637,7 +1650,8 @@
         "ru": "Смешать все ингредиенты, взбить миксером до однородной консистенции.",
         "en": "Combine all ingredients and whip with a mixer until smooth and homogeneous.",
         "vi": "Trộn tất cả nguyên liệu và đánh bằng máy trộn đến khi mịn và đồng nhất."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -1715,7 +1729,8 @@
         "ru": "Отделить белки от желтков — использовать только желтки. Желтки растереть с сахаром, солью и крахмалом. Отдельно разогреть молоко и довести до кипения, затем влить его в яично-сахарную смесь. Перелить обратно в сотейник и проварить крем до загустения, постоянно помешивая, чтобы избежать пригорания. Снять с огня, добавить ваниль, сливочное масло и крем-сыр (комнатной температуры). Переложить в емкость, накрыть пленкой в контакт и убрать в холодильник для стабилизации на 4–5 часов (лучше 12).",
         "en": "Separate egg whites from yolks — use only yolks. Mix yolks with sugar, salt, and corn starch. Heat milk separately until boiling, then pour it into the yolk mixture. Return to the saucepan and cook until thickened while stirring constantly. Remove from heat and add vanilla, butter, and cream cheese (room temperature). Transfer to a container, cover with plastic wrap touching the surface, and refrigerate for 4–5 hours (preferably 12) to stabilize.",
         "vi": "Tách lòng trắng và lòng đỏ trứng — chỉ sử dụng lòng đỏ. Trộn lòng đỏ với đường, muối và tinh bột bắp. Đun nóng sữa đến sôi rồi đổ vào hỗn hợp lòng đỏ. Đổ lại vào nồi và nấu đến khi đặc, khuấy liên tục để tránh cháy. Nhấc khỏi bếp, thêm vani, bơ và phô mai kem (nhiệt độ phòng). Chuyển vào hộp, phủ màng bọc thực phẩm sát mặt kem và để tủ lạnh 4–5 giờ (tốt nhất 12 giờ) để ổn định."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -2118,7 +2133,8 @@
         "ru": "Сухие ингредиенты отдельно, влажные ингредиенты отдельно, затем соединить и вымешивать миксером недолго, чтобы тесто было воздушным, а не тугим. Отпекать при 175 градусах при конвекции - «15» на протяжении 30 минут (при полной загрузке — 26 шт).",
         "en": "Dry ingredients separately, wet ingredients separately, then combine and mix with a mixer briefly so that the dough is airy, not tough. Bake at 175 degrees with convection - '15' for 30 minutes (at full load - 26 pcs).",
         "vi": "Trộn riêng các nguyên liệu khô và nguyên liệu ướt, sau đó kết hợp lại và dùng máy trộn đều trong thời gian ngắn để bột được xốp mịn, không bị nén chặt. Nướng ở 175 độ C với chế độ đối lưu - '15' trong vòng 30 phút (khi xếp đầy lò - 26 chiếc)."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -2161,7 +2177,8 @@
         "ru": "Инструкции по приготовлению не предоставлены.",
         "en": "Preparation instructions not provided.",
         "vi": "Không có hướng dẫn chế biến."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -2304,7 +2321,8 @@
         "ru": "Замешать молоко, желтки, дрожжи, сахар и соль в емкости. Пробить блендером. Просеять муку в дежу/миску. Влить замес, замесить тесто. После получения однородной тугой массы ввести холодное нарубленое сливочное масло. Замесить тесто до однородной текстуры(не долго)и оставить вызревать до увеличения объема в 2 раза под пленкой.После увеличения теста, обмять и повторно оставить на вызревание. После очередного увеличения теста, обмять выложить в формы, накрыть, дать созреть.Выпекать при температуре 200 гр при конвекции 35 20 мин, после понизить температуру до 190, конвекцию до 25 и отпекать еще 40 минут.",
         "en": "Mix milk, yolks, yeast, sugar and salt in a container. Beat with a blender. Sift flour into a bowl. Pour in the mixture, knead the dough. After obtaining a homogeneous tight mass, add cold chopped butter. Knead the dough until a homogeneous texture (not long) and leave to mature until the volume doubles under the film. After the dough has increased, knead and leave to mature again. After the dough has increased again, knead, put it in molds, cover, let it mature. Bake at a temperature of 200 degrees with convection 35 for 20 minutes, then reduce the temperature to 190, convection to 25 and bake for another 40 minutes.",
         "vi": "Trộn sữa, lòng đỏ trứng, men, đường và muối trong một dụng cụ. Xay bằng máy xay cầm tay. Rây bột mì vào cối/máy trộn hoặc tô. Đổ hỗn hợp lỏng vào và nhồi bột. Khi bột đạt trạng thái đồng nhất và khá dai, cho bơ lạnh đã băm nhỏ vào. Nhồi ngắn đến khi bột mịn đồng đều, sau đó phủ kín và để ủ đến khi thể tích tăng gấp đôi. Khi bột nở, đấm xẹp và tiếp tục ủ lần hai. Sau khi bột nở lại, đấm xẹp, cho vào khuôn, đậy kín và để bột nở lần cuối. Nướng ở 200°C, chế độ đối lưu 35 trong 20 phút, sau đó hạ nhiệt xuống 190°C, đối lưu 25 và nướng thêm 40 phút."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -2873,7 +2891,7 @@
         "en": "Place honey, sugar, and butter in a heavy-bottomed, high-sided saucepan and cook over medium heat until the sugar dissolves. Add salt and baking soda, and cook, stirring constantly, until it reaches a bright caramel color. Carefully transfer the mixture to a mixer bowl, let it cool for 15-20 minutes, attach the paddle attachment, then add eggs and the sifted flour and cocoa mixture. Mix the dough, transfer it to a floured bowl, cover with plastic wrap (touching the surface), and refrigerate for at least 4 hours, preferably overnight.",
         "vi": "Cho mật ong, đường và bơ vào nồi đáy dày thành cao, nấu trên lửa vừa cho đến khi đường tan. Thêm muối và muối nở, tiếp tục nấu và khuấy liên tục đến khi hỗn hợp có màu caramel sáng. Chuyển cẩn thận sang tô máy trộn, để nguội 15–20 phút, lắp cánh khuấy, thêm trứng và hỗn hợp bột mì trộn với ca cao đã rây. Nhào thành bột, chuyển sang bát đã phủ bột mì, bọc màng bọc thực phẩm sát mặt và để trong tủ lạnh ít nhất 4 giờ, tốt nhất qua đêm."
       },
-      "hidden": true
+      "hidden": false
     },
     {
       "name": {
@@ -2945,7 +2963,7 @@
         "en": "Prepare the ganache in advance: heat the cream to 80°C (do not boil!), pour over the chocolate, dissolve, and blend until smooth. Cover with plastic wrap (touching the surface) and stabilize in the fridge for at least 6 hours. Pre-chill the mixer bowl and whisk. Beat cold cream cheese with powdered sugar, honey, and vanilla until smooth. Add cold yogurt, combine, then pour in the cream and whip (2-3 minutes) until it reaches a thick yogurt consistency. Use 165g of cream per layer (6 layers in total).",
         "vi": "Chuẩn bị ganache trước: đun nóng kem tươi đến 80°C (không đun sôi), đổ lên sô cô la, khuấy tan rồi xay bằng máy xay cầm tay cho mịn. Phủ màng bọc thực phẩm sát mặt và để ổn định trong tủ lạnh ít nhất 6 giờ. Làm lạnh trước tô và phới đánh. Đánh phô mai kem lạnh với đường bột, mật ong và vani đến khi mịn. Thêm sữa chua lạnh, trộn đều, sau đó cho kem tươi vào và đánh tiếp 2–3 phút đến khi đạt độ đặc như sữa chua đặc. Mỗi lớp dùng 165 g kem (tổng cộng 6 lớp)."
       },
-      "hidden": true
+      "hidden": false
     },
     {
       "name": {
@@ -3017,7 +3035,7 @@
         "en": "Soak the gelatin in water. In a saucepan, combine cocoa powder, cream, sugar, and rum; bring to a boil while stirring constantly. Add the gelatin and butter, and whisk until smooth. Blend with an immersion blender and let cool to 42–45°C. Use to coat cakes that have been pre-frozen for about an hour.",
         "vi": "Ngâm gelatin trong nước. Trong nồi nhỏ trộn bột ca cao, kem tươi, đường và rượu rum, đun sôi nhẹ trong khi khuấy liên tục. Thêm gelatin và bơ, khuấy bằng phới đến khi mịn. Xay bằng máy xay cầm tay, để nguội đến 42–45°C. Dùng để phủ bánh đã được làm lạnh trong tủ đông khoảng 1 giờ."
       },
-      "hidden": true
+      "hidden": false
     },
     {
       "name": {
@@ -3276,7 +3294,8 @@
         "ru": "Взбить яичные желтки, сахар и соль до полного растворения сахара. Добавить размягченное сливочное масло и тщательно перемешать — не должно остаться мелких кусочков масла. Добавить просеянные сухие ингредиенты (муку, какао и разрыхлитель). Собрать тесто в шар, раскатать между двумя листами пергамента до толщины около 1 см (тесто липкое — это нормально). Выложить на доску и заморозить 10–15 минут. Вырезать тарталетки кольцом. Выпекать в формочках диаметром 8 см при 170°C, конвекция 20, около 15 минут (пароконвектомат заранее хорошо разогреть). 1 тарталетка — 40 г.",
         "en": "Whip egg yolks, sugar and salt until the sugar is fully dissolved. Add softened butter and mix thoroughly — no small pieces of butter should remain. Add sifted dry ingredients (flour, cocoa and baking powder). Gather the dough into a ball, roll between two sheets of parchment to about 1 cm thick (it will be sticky — that is normal). Place on a board and freeze for 10–15 minutes. Cut tartlets with a ring. Bake in 8 cm tartlet molds at 170°C, convection 20, about 15 minutes (preheat the combi oven well). 1 tartlet — 40 g.",
         "vi": "Đánh lòng đỏ trứng, đường và muối đến khi đường tan hoàn toàn. Thêm bơ mềm và trộn kỹ — không còn hạt bơ nhỏ. Thêm nguyên liệu khô đã rây (bột mì, cacao và bột nở). Vo bột thành khối, cán giữa hai tờ giấy nến dày khoảng 1 cm (bột dính là bình thường). Đặt lên thớt và đông lạnh 10–15 phút. Cắt tart bằng vòng. Nướng trong khuôn tart đường kính 8 cm ở 170°C, đối lưu 20, khoảng 15 phút (làm nóng trước lò hấp-nướng). 1 tart — 40 g."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -3347,7 +3366,8 @@
         "ru": "Перетереть желтки с сахаром, добавить молоко и кофе, варить на медленном огне до 85°C. Когда на лопатке остаётся проверочная полоса от пальца, добавить желатин, шоколад и масло, пробить блендером, процедить через сито в контейнер, закрыть плёнкой в контакт и стабилизировать в холодильнике 6 часов.",
         "en": "Rub the yolks with sugar, add milk and coffee, cook over low heat to 85°C. When a finger leaves a clean line on the spatula, add gelatin, chocolate and butter, blend, strain into a container, cover with film in contact and stabilize in the fridge for 6 hours.",
         "vi": "Trộn lòng đỏ với đường, thêm sữa và cà phê, nấu lửa nhỏ đến 85°C. Khi quệt ngón tay trên thìa để lại vệt sạch, thêm gelatin, sô-cô-la và bơ, xay blender, lọc qua rây vào hộp, phủ màng sát mặt và ổn định tủ lạnh 6 giờ."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -3390,7 +3410,8 @@
         "ru": "Подогреть сливки до 80°C и вылить на шоколад, пробить погружным блендером. В холодный маскарпоне вливать ганаш и одновременно взбивать крем на средних оборотах.",
         "en": "Heat the cream to 80°C and pour over the chocolate, blend with a stick blender. Pour the ganache into cold mascarpone while whipping the cream on medium speed.",
         "vi": "Đun kem đến 80°C, đổ lên sô-cô-la, xay máy cầm tay. Từ từ đổ ganache vào mascarpone lạnh và đánh kem tốc độ trung bình."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -3440,7 +3461,8 @@
         "ru": "Раскладка на 6 шт. На тарталетку диаметром 6 см отсадить кремю, сверху высадить каплями крем-ганаш и посыпать какао. Меняйте Шт. для пересчёта.",
         "en": "Batch for 6 pcs. Pipe cremeux onto a 6 cm tartlet, pipe cream-ganache drops on top and dust with cocoa. Change Pcs to recalculate.",
         "vi": "Mẻ cho 6 cái. Bắt cremeux lên tart đường kính 6 cm, phía trên bắt từng giọt kem-ganache và rắc cacao. Đổi Pcs để tính lại."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
@@ -3996,7 +4018,8 @@
         "ru": "Раскладка на 6 порций. Все ингредиенты кроме желатина соединить в кастрюле и довести до кипения. Замоченный желатин ввести в сливочную массу и разлить по стаканчикам по 116 г. Когда панакота застынет, залить 15 г карамели и посыпать по диагонали тыквенными семечками (2 г). Меняйте Шт. — граммы пересчитаются.",
         "en": "Batch for 6 portions. Combine everything except gelatin in a saucepan and bring to a boil. Stir bloomed gelatin into the cream mixture and pour into cups, 116 g each. When set, pour 15 g caramel on top and sprinkle pumpkin seeds (2 g) diagonally. Change Pcs to recalculate.",
         "vi": "Mẻ cho 6 phần. Cho tất cả trừ gelatin vào nồi, đun sôi. Cho gelatin đã ngâm vào khối kem và rót ra ly, mỗi ly 116 g. Khi đông, đổ 15 g caramel và rắc hạt bí (2 g) theo đường chéo. Đổi Pcs để tính lại."
-      }
+      },
+      "hidden": true
     },
     {
       "name": {
