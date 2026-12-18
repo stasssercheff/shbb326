@@ -4570,6 +4570,362 @@
         "en": "Per 1 whole cake, 22 cm. Totals: layers 481 g, cream 475 g, flakes 120 g. Change Amount to recalculate. Place the first almond layer. Spread about half the cream. Cover with the second layer. Spread the remaining cream on top and sides. Coat with flaked almonds. Refrigerate for at least 6 hours.",
         "vi": "Cho 1 bánh nguyên, đường kính 22 cm. Tổng: cốt 481 g, kem 475 g, hạnh nhân lát 120 g. Đổi Số lượng để tính lại. Đặt lớp hạnh nhân thứ nhất. Phết khoảng nửa kem. Đậy lớp thứ hai. Phết phần kem còn lại lên mặt và thành. Rắc hạnh nhân lát. Để tủ lạnh tối thiểu 6 giờ."
       }
+    },
+    {
+      "name": {
+        "ru": "ПФ ШОКОЛАДНЫЙ БИСКВИТ",
+        "en": "PREP CHOCOLATE SPONGE",
+        "vi": "CỐT BÔNG LAN SÔ CÔ LA"
+      },
+      "key": "Количество",
+      "ingredients": [
+        {
+          "№": 1,
+          "Продукт": "Количество",
+          "Ingredient": "Amount",
+          "Ingredient_vi": "Số lượng",
+          "Шт/гр": "1755"
+        },
+        {
+          "№": 2,
+          "Продукт": "Пшеничная мука",
+          "Ingredient": "Wheat flour",
+          "Ingredient_vi": "Bột mì",
+          "Шт/гр": "280"
+        },
+        {
+          "№": 3,
+          "Продукт": "Крахмал кукурузный",
+          "Ingredient": "Corn starch",
+          "Ingredient_vi": "Tinh bột bắp",
+          "Шт/гр": "35"
+        },
+        {
+          "№": 4,
+          "Продукт": "Какао алкализованное",
+          "Ingredient": "Alkalized cocoa",
+          "Ingredient_vi": "Ca cao kiềm hóa",
+          "Шт/гр": "110"
+        },
+        {
+          "№": 5,
+          "Продукт": "Сода пищевая",
+          "Ingredient": "Baking soda",
+          "Ingredient_vi": "Muối nở",
+          "Шт/гр": "10"
+        },
+        {
+          "№": 6,
+          "Продукт": "Разрыхлитель",
+          "Ingredient": "Baking powder",
+          "Ingredient_vi": "Bột nở",
+          "Шт/гр": "4"
+        },
+        {
+          "№": 7,
+          "Продукт": "Соль",
+          "Ingredient": "Salt",
+          "Ingredient_vi": "Muối",
+          "Шт/гр": "6"
+        },
+        {
+          "№": 8,
+          "Продукт": "Сахар",
+          "Ingredient": "Sugar",
+          "Ingredient_vi": "Đường",
+          "Шт/гр": "260"
+        },
+        {
+          "№": 9,
+          "Продукт": "Сахар коричневый",
+          "Ingredient": "Brown sugar",
+          "Ingredient_vi": "Đường nâu",
+          "Шт/гр": "180"
+        },
+        {
+          "№": 10,
+          "Продукт": "Масло растительное",
+          "Ingredient": "Vegetable oil",
+          "Ingredient_vi": "Dầu thực vật",
+          "Шт/гр": "170"
+        },
+        {
+          "№": 11,
+          "Продукт": "Яйцо",
+          "Ingredient": "Egg",
+          "Ingredient_vi": "Trứng",
+          "Шт/гр": "3"
+        },
+        {
+          "№": 12,
+          "Продукт": "Молоко",
+          "Ingredient": "Milk",
+          "Ingredient_vi": "Sữa",
+          "Шт/гр": "180"
+        },
+        {
+          "№": 13,
+          "Продукт": "Рисовый уксус",
+          "Ingredient": "Rice vinegar",
+          "Ingredient_vi": "Giấm gạo",
+          "Шт/гр": "12"
+        },
+        {
+          "№": 14,
+          "Продукт": "Греческий йогурт",
+          "Ingredient": "Greek yogurt",
+          "Ingredient_vi": "Sữa chua Hy Lạp",
+          "Шт/гр": "120"
+        },
+        {
+          "№": 15,
+          "Продукт": "Готовый кофе",
+          "Ingredient": "Brewed coffee",
+          "Ingredient_vi": "Cà phê pha",
+          "Шт/гр": "320"
+        }
+      ],
+      "process": {
+        "ru": "Замес на 2 торта. Выход теста 1755 г — 3 формы по 585 г. Меняйте «Количество» — граммы пересчитаются. Смешать муку, кукурузный крахмал, какао, соду, разрыхлитель и соль. В отдельной ёмкости соединить яйца, сахар, коричневый сахар, растительное масло, молоко, греческий йогурт и рисовый уксус. Объединить сухую и жидкую смеси и перемешать до однородности. Влить горячий готовый кофе (2 шота эспрессо, остальное кипяток) и перемешать: тесто получится жидким. Разлить в 3 подготовленные формы по 585 г. Выпекать при 165–170°C, конвекция 15, до сухой шпажки. Полностью остудить, завернуть в плёнку и убрать в холодильник для стабилизации.",
+        "en": "Batch for 2 cakes. Batter yield 1755 g — 3 pans of 585 g. Change Amount to recalculate. Mix flour, corn starch, cocoa, baking soda, baking powder and salt. In a separate bowl combine eggs, sugar, brown sugar, vegetable oil, milk, Greek yogurt and rice vinegar. Combine the dry and wet mixes and stir until smooth. Pour in the hot coffee (2 espresso shots, the rest boiling water) and mix: the batter will be quite thin. Divide into 3 prepared pans, 585 g each. Bake at 165–170°C, convection 15, until a skewer comes out clean. Cool completely, wrap in plastic and refrigerate to stabilize.",
+        "vi": "Mẻ cho 2 bánh. Khối bột 1755 g — 3 khuôn, mỗi khuôn 585 g. Đổi Số lượng để tính lại. Trộn bột mì, tinh bột bắp, ca cao, muối nở, bột nở và muối. Ở tô khác trộn trứng, đường, đường nâu, dầu thực vật, sữa, sữa chua Hy Lạp và giấm gạo. Trộn hỗn hợp khô với ướt đến mịn. Đổ cà phê nóng (2 shot espresso, phần còn lại nước sôi) và khuấy: bột sẽ khá lỏng. Chia vào 3 khuôn đã chuẩn bị, mỗi khuôn 585 g. Nướng 165–170°C, đối lưu 15, đến khi xiên que khô. Để nguội hoàn toàn, bọc màng và để tủ lạnh cho ổn định."
+      }
+    },
+    {
+      "name": {
+        "ru": "ПФ ВИШНЁВЫЙ КОНФИТЮР",
+        "en": "PREP CHERRY CONFITURE",
+        "vi": "MỨT ANH ĐÀO"
+      },
+      "key": "Количество",
+      "ingredients": [
+        {
+          "№": 1,
+          "Продукт": "Количество",
+          "Ingredient": "Amount",
+          "Ingredient_vi": "Số lượng",
+          "Шт/гр": "340"
+        },
+        {
+          "№": 2,
+          "Продукт": "Вишня без косточки",
+          "Ingredient": "Pitted cherries",
+          "Ingredient_vi": "Anh đào bỏ hạt",
+          "Шт/гр": "245"
+        },
+        {
+          "№": 3,
+          "Продукт": "Сахар",
+          "Ingredient": "Sugar",
+          "Ingredient_vi": "Đường",
+          "Шт/гр": "60"
+        },
+        {
+          "№": 4,
+          "Продукт": "Крахмал кукурузный",
+          "Ingredient": "Corn starch",
+          "Ingredient_vi": "Tinh bột bắp",
+          "Шт/гр": "14"
+        },
+        {
+          "№": 5,
+          "Продукт": "Вода холодная",
+          "Ingredient": "Cold water",
+          "Ingredient_vi": "Nước lạnh",
+          "Шт/гр": "20"
+        },
+        {
+          "№": 6,
+          "Продукт": "Лимонная кислота",
+          "Ingredient": "Citric acid",
+          "Ingredient_vi": "Axit citric",
+          "Шт/гр": "1"
+        }
+      ],
+      "process": {
+        "ru": "Замес на 1 торт, выход 340 г. Меняйте «Количество» — граммы пересчитаются. Вишню соединить с сахаром и нагреть до выделения сока. Крахмал тщательно размешать с холодной водой. Ввести крахмальную смесь в горячую вишню, постоянно перемешивая, и проварить до загустения. Добавить лимонную кислоту и перемешать. Переложить в ёмкость, накрыть плёнкой в контакт и быстро охладить. При сборке использовать весь конфитюр, ориентир 140 г в центр каждого слоя.",
+        "en": "Batch for 1 cake, yield 340 g. Change Amount to recalculate. Combine the cherries with sugar and heat until they release juice. Stir the starch thoroughly into the cold water. Pour the starch slurry into the hot cherries, stirring constantly, and cook until thick. Add citric acid and mix. Transfer to a container, cover with plastic wrap touching the surface and cool quickly. Use the whole batch when assembling the cake, about 140 g in the center of each layer.",
+        "vi": "Mẻ cho 1 bánh, ra 340 g. Đổi Số lượng để tính lại. Trộn anh đào với đường và đun đến khi ra nước. Khuấy kỹ tinh bột với nước lạnh. Đổ hỗn hợp tinh bột vào anh đào nóng, khuấy liên tục, và đun đến khi đặc. Thêm axit citric và khuấy đều. Cho vào hộp, phủ màng bọc sát mặt và làm nguội nhanh. Khi lắp bánh dùng hết mẻ, khoảng 140 g vào giữa mỗi lớp."
+      }
+    },
+    {
+      "name": {
+        "ru": "ПФ ШОКОЛАДНЫЙ КРЕМ",
+        "en": "PREP CHOCOLATE CREAM",
+        "vi": "KEM SÔ CÔ LA"
+      },
+      "key": "Количество",
+      "ingredients": [
+        {
+          "№": 1,
+          "Продукт": "Количество",
+          "Ingredient": "Amount",
+          "Ingredient_vi": "Số lượng",
+          "Шт/гр": "364"
+        },
+        {
+          "№": 2,
+          "Продукт": "Сливки 35%",
+          "Ingredient": "Cream 35%",
+          "Ingredient_vi": "Kem 35%",
+          "Шт/гр": "202.7"
+        },
+        {
+          "№": 3,
+          "Продукт": "Шоколадные капли темные Grand-Place D07C",
+          "Ingredient": "Dark chocolate chips Grand-Place D07C",
+          "Ingredient_vi": "Sô cô la đen chip Grand-Place D07C",
+          "Шт/гр": "90.1"
+        },
+        {
+          "№": 4,
+          "Продукт": "Кувертюр молочный Grand-Place M35B",
+          "Ingredient": "Milk couverture Grand-Place M35B",
+          "Ingredient_vi": "Couverture sữa Grand-Place M35B",
+          "Шт/гр": "63.1"
+        },
+        {
+          "№": 5,
+          "Продукт": "Какао алкализованное Guan Chong",
+          "Ingredient": "Alkalized cocoa Guan Chong",
+          "Ingredient_vi": "Ca cao kiềm hóa Guan Chong",
+          "Шт/гр": "8.1"
+        }
+      ],
+      "process": {
+        "ru": "Замес на 1 торт. Итого по продуктам 364 г (в записи кондитера было 400 г — в карточке стоит сумма граммовок). Меняйте «Количество» — граммы пересчитаются. Какао просеять. Сливки соединить с какао и нагреть, тщательно размешивая до однородности. Вылить горячие сливки на оба шоколада, оставить на 1–2 минуты и пробить погружным блендером до гладкой эмульсии. Накрыть плёнкой в контакт и убрать в холодильник на 8–12 часов.",
+        "en": "Batch for 1 cake. Ingredient total 364 g (the pastry note said 400 g — this card uses the sum of the weighed products). Change Amount to recalculate. Sift the cocoa. Combine the cream with the cocoa and heat, stirring until smooth. Pour the hot cream over both chocolates, rest 1–2 minutes and blend with an immersion blender to a smooth emulsion. Cover with plastic wrap touching the surface and refrigerate for 8–12 hours.",
+        "vi": "Mẻ cho 1 bánh. Tổng nguyên liệu 364 g (ghi chú đầu bếp là 400 g — thẻ này lấy đúng tổng khối lượng). Đổi Số lượng để tính lại. Rây ca cao. Trộn kem với ca cao và đun, khuấy đến mịn. Đổ kem nóng lên cả hai loại sô cô la, để 1–2 phút rồi xay bằng máy xay cầm tay đến nhũ mịn. Phủ màng bọc sát mặt và để tủ lạnh 8–12 giờ."
+      }
+    },
+    {
+      "name": {
+        "ru": "ШОКОЛАДНЫЙ ТОРТ С ВИШНЁВЫМ КОНФИТЮРОМ",
+        "en": "CHOCOLATE CAKE WITH CHERRY CONFITURE",
+        "vi": "BÁNH SÔ CÔ LA MỨT ANH ĐÀO"
+      },
+      "key": "Количество",
+      "ingredients": [
+        {
+          "№": 1,
+          "Продукт": "Количество",
+          "Ingredient": "Amount",
+          "Ingredient_vi": "Số lượng",
+          "Шт/гр": "1581.5"
+        },
+        {
+          "№": 2,
+          "Продукт": "ПФ Шоколадный бисквит",
+          "Ingredient": "Prep chocolate sponge",
+          "Ingredient_vi": "Cốt bông lan sô cô la",
+          "Шт/гр": "877.5"
+        },
+        {
+          "№": 3,
+          "Продукт": "ПФ Вишнёвый конфитюр",
+          "Ingredient": "Prep cherry confiture",
+          "Ingredient_vi": "Mứt anh đào",
+          "Шт/гр": "340"
+        },
+        {
+          "№": 4,
+          "Продукт": "ПФ Шоколадный крем",
+          "Ingredient": "Prep chocolate cream",
+          "Ingredient_vi": "Kem sô cô la",
+          "Шт/гр": "364"
+        }
+      ],
+      "process": {
+        "ru": "Раскладка на 1 торт, около 10 порций. Итого 1581.5 г: бисквит 877.5 г (половина замеса на 2 торта), вишнёвый конфитюр 340 г, шоколадный крем 364 г. Меняйте «Количество» — граммы пересчитаются. Охлаждённый бисквит разрезать на коржи. В разъёмной форме с ацетатной плёнкой распределить крем по коржу и сформовать бортики (ориентир 150 г крема на слой), в центр выложить вишнёвый конфитюр (ориентир 140 г на слой). Накрыть плёнкой в контакт и стабилизировать в холодильнике. Сверху оформить оставшимся кремом (ориентир 100 г), разрезать на 10 одинаковых порций и украсить веточками розмарина.",
+        "en": "Per 1 cake, about 10 portions. Total 1581.5 g: sponge 877.5 g (half of the 2-cake batch), cherry confiture 340 g, chocolate cream 364 g. Change Amount to recalculate. Cut the chilled sponge into layers. In a springform lined with acetate, spread the cream on a layer and build a rim (about 150 g cream per layer), then place cherry confiture in the center (about 140 g per layer). Cover with plastic wrap touching the surface and stabilize in the fridge. Finish the top with the remaining cream (about 100 g), cut into 10 equal portions and decorate with rosemary sprigs.",
+        "vi": "Cho 1 bánh, khoảng 10 phần. Tổng 1581.5 g: bông lan 877.5 g (một nửa mẻ 2 bánh), mứt anh đào 340 g, kem sô cô la 364 g. Đổi Số lượng để tính lại. Cắt bông lan đã nguội thành các lớp. Trong khuôn đáy rời lót acetate, phết kem lên lớp bánh và tạo thành (khoảng 150 g kem mỗi lớp), cho mứt anh đào vào giữa (khoảng 140 g mỗi lớp). Phủ màng bọc sát mặt và ổn định trong tủ lạnh. Phủ phần kem còn lại lên mặt (khoảng 100 g), cắt 10 phần đều và trang trí cành hương thảo."
+      }
+    },
+    {
+      "name": {
+        "ru": "ПФ МОЛОЧНАЯ ПАНАКОТА",
+        "en": "PREP MILK PANNA COTTA",
+        "vi": "PANNA COTTA SỮA"
+      },
+      "key": "Порции",
+      "ingredients": [
+        {
+          "№": 1,
+          "Продукт": "Порции",
+          "Ingredient": "Portions",
+          "Ingredient_vi": "Phần",
+          "Шт/гр": "5"
+        },
+        {
+          "№": 2,
+          "Продукт": "Молоко",
+          "Ingredient": "Milk",
+          "Ingredient_vi": "Sữa",
+          "Шт/гр": "400"
+        },
+        {
+          "№": 3,
+          "Продукт": "Сливки",
+          "Ingredient": "Cream",
+          "Ingredient_vi": "Kem sữa",
+          "Шт/гр": "100"
+        },
+        {
+          "№": 4,
+          "Продукт": "Сахар",
+          "Ingredient": "Sugar",
+          "Ingredient_vi": "Đường",
+          "Шт/гр": "40"
+        },
+        {
+          "№": 5,
+          "Продукт": "Желатин",
+          "Ingredient": "Gelatin",
+          "Ingredient_vi": "Gelatin",
+          "Шт/гр": "7"
+        }
+      ],
+      "process": {
+        "ru": "Замес базы на 5 порций, выход 547 г. Меняйте «Порции» — граммы пересчитаются. Желатин замочить в холодной воде до набухания и отжать. Молоко, сливки и сахар нагреть, помешивая, до растворения сахара, не доводя до кипения. Снять с огня, ввести желатин и перемешать до полного растворения. Разлить по формам и охладить до полного застывания. На 1 порцию базы приходится 109.4 г.",
+        "en": "Base batch for 5 portions, yield 547 g. Change Portions to recalculate. Soak the gelatin in cold water until bloomed, then squeeze it out. Heat the milk, cream and sugar, stirring, until the sugar dissolves, without boiling. Take off the heat, stir in the gelatin until fully dissolved. Pour into molds and chill until completely set. One portion of the base is 109.4 g.",
+        "vi": "Mẻ nền cho 5 phần, ra 547 g. Đổi Phần để tính lại. Ngâm gelatin trong nước lạnh đến khi nở, rồi vắt. Đun sữa, kem và đường, khuấy đến khi đường tan, không để sôi. Nhấc khỏi bếp, cho gelatin vào và khuấy đến tan hết. Rót vào khuôn và làm lạnh đến khi đông hoàn toàn. Mỗi phần nền là 109.4 g."
+      }
+    },
+    {
+      "name": {
+        "ru": "МОЛОЧНАЯ ПАНАКОТА С МАНДАРИНОВЫМ КОНФИТЮРОМ",
+        "en": "MILK PANNA COTTA WITH TANGERINE CONFITURE",
+        "vi": "PANNA COTTA SỮA MỨT QUÝT"
+      },
+      "key": "Порции",
+      "ingredients": [
+        {
+          "№": 1,
+          "Продукт": "Порции",
+          "Ingredient": "Portions",
+          "Ingredient_vi": "Phần",
+          "Шт/гр": "5"
+        },
+        {
+          "№": 2,
+          "Продукт": "ПФ Молочная панакота",
+          "Ingredient": "Prep milk panna cotta",
+          "Ingredient_vi": "Panna cotta sữa",
+          "Шт/гр": "547"
+        },
+        {
+          "№": 3,
+          "Продукт": "Мандариновый конфитюр",
+          "Ingredient": "Tangerine confiture",
+          "Ingredient_vi": "Mứt quýt",
+          "Шт/гр": "150"
+        }
+      ],
+      "process": {
+        "ru": "Раскладка на 5 порций. На 1 порцию: 109.4 г базы и 30 г покупного мандаринового конфитюра. Меняйте «Порции» — граммы пересчитаются. После застывания молочной панакоты залить сверху мандариновый конфитюр.",
+        "en": "Batch for 5 portions. Per portion: 109.4 g of the base and 30 g of purchased tangerine confiture. Change Portions to recalculate. Once the milk panna cotta has set, pour the tangerine confiture on top.",
+        "vi": "Mẻ cho 5 phần. Mỗi phần: 109.4 g nền và 30 g mứt quýt mua sẵn. Đổi Phần để tính lại. Khi panna cotta sữa đã đông, đổ mứt quýt lên trên."
+      }
     }
   ]
 }

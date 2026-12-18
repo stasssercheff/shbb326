@@ -13,10 +13,10 @@ function goBack() {
 }
 
 const dataFiles = {
-  Preps: 'data/preps.json?v=20261218-1',
+  Preps: 'data/preps.json?v=20261218-2',
 };
 
-const POSITIONS_FILE = 'data/positions.json?v=20260927-2';
+const POSITIONS_FILE = 'data/positions.json?v=20261218-2';
 
 const STORAGE_PREFIX = 'pastry_ttk_v4';
 const EXPANDED_KEY = `${STORAGE_PREFIX}_expanded`;
