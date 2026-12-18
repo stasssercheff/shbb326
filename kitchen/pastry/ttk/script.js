@@ -13,7 +13,7 @@ function goBack() {
 }
 
 const dataFiles = {
-  Preps: 'data/preps.json?v=20260927-2',
+  Preps: 'data/preps.json?v=20261218-1',
 };
 
 const POSITIONS_FILE = 'data/positions.json?v=20260927-2';

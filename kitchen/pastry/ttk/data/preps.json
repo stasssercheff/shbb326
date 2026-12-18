@@ -1071,7 +1071,7 @@
         "en": "Place all ingredients except starch in a saucepan, boil, blend, add starch, blend. Let cool slightly, pack into vacuum bags.",
         "vi": "Cho tất cả nguyên liệu trừ tinh bột vào nồi, đun sôi rồi xay bằng máy xay cầm tay. Thêm tinh bột và xay lại. Để nguội nhẹ rồi đóng gói vào túi hút chân không."
       },
-      "hidden": true
+      "hidden": false
     },
     {
       "name": {
@@ -2891,7 +2891,7 @@
         "en": "Place honey, sugar, and butter in a heavy-bottomed, high-sided saucepan and cook over medium heat until the sugar dissolves. Add salt and baking soda, and cook, stirring constantly, until it reaches a bright caramel color. Carefully transfer the mixture to a mixer bowl, let it cool for 15-20 minutes, attach the paddle attachment, then add eggs and the sifted flour and cocoa mixture. Mix the dough, transfer it to a floured bowl, cover with plastic wrap (touching the surface), and refrigerate for at least 4 hours, preferably overnight.",
         "vi": "Cho mật ong, đường và bơ vào nồi đáy dày thành cao, nấu trên lửa vừa cho đến khi đường tan. Thêm muối và muối nở, tiếp tục nấu và khuấy liên tục đến khi hỗn hợp có màu caramel sáng. Chuyển cẩn thận sang tô máy trộn, để nguội 15–20 phút, lắp cánh khuấy, thêm trứng và hỗn hợp bột mì trộn với ca cao đã rây. Nhào thành bột, chuyển sang bát đã phủ bột mì, bọc màng bọc thực phẩm sát mặt và để trong tủ lạnh ít nhất 4 giờ, tốt nhất qua đêm."
       },
-      "hidden": false
+      "hidden": true
     },
     {
       "name": {
@@ -2963,7 +2963,7 @@
         "en": "Prepare the ganache in advance: heat the cream to 80°C (do not boil!), pour over the chocolate, dissolve, and blend until smooth. Cover with plastic wrap (touching the surface) and stabilize in the fridge for at least 6 hours. Pre-chill the mixer bowl and whisk. Beat cold cream cheese with powdered sugar, honey, and vanilla until smooth. Add cold yogurt, combine, then pour in the cream and whip (2-3 minutes) until it reaches a thick yogurt consistency. Use 165g of cream per layer (6 layers in total).",
         "vi": "Chuẩn bị ganache trước: đun nóng kem tươi đến 80°C (không đun sôi), đổ lên sô cô la, khuấy tan rồi xay bằng máy xay cầm tay cho mịn. Phủ màng bọc thực phẩm sát mặt và để ổn định trong tủ lạnh ít nhất 6 giờ. Làm lạnh trước tô và phới đánh. Đánh phô mai kem lạnh với đường bột, mật ong và vani đến khi mịn. Thêm sữa chua lạnh, trộn đều, sau đó cho kem tươi vào và đánh tiếp 2–3 phút đến khi đạt độ đặc như sữa chua đặc. Mỗi lớp dùng 165 g kem (tổng cộng 6 lớp)."
       },
-      "hidden": false
+      "hidden": true
     },
     {
       "name": {
@@ -3035,7 +3035,7 @@
         "en": "Soak the gelatin in water. In a saucepan, combine cocoa powder, cream, sugar, and rum; bring to a boil while stirring constantly. Add the gelatin and butter, and whisk until smooth. Blend with an immersion blender and let cool to 42–45°C. Use to coat cakes that have been pre-frozen for about an hour.",
         "vi": "Ngâm gelatin trong nước. Trong nồi nhỏ trộn bột ca cao, kem tươi, đường và rượu rum, đun sôi nhẹ trong khi khuấy liên tục. Thêm gelatin và bơ, khuấy bằng phới đến khi mịn. Xay bằng máy xay cầm tay, để nguội đến 42–45°C. Dùng để phủ bánh đã được làm lạnh trong tủ đông khoảng 1 giờ."
       },
-      "hidden": false
+      "hidden": true
     },
     {
       "name": {
